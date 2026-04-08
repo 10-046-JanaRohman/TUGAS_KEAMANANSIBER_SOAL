@@ -1,0 +1,703 @@
+// ==========================================================
+// CISA DOMAIN 2: IT Governance & Management - Cybersecurity Focus (Set Baru: 1-100)
+// ==========================================================
+
+Q1 Faktor paling kritis penentu keberhasilan penerapan tata kelola keamanan informasi di sebuah organisasi adalah: {
+    =Dukungan yang kuat dan terlihat dari manajemen eksekutif / dewan direksi.
+    ~Penggunaan alat keamanan (firewall/IDS) yang paling mahal di pasaran.
+    ~Jumlah staf teknis keamanan siber yang memiliki sertifikasi tingkat lanjut.
+    ~Adanya ancaman hukum dari pemerintah atau regulator setempat.
+}
+
+Q2 Perbedaan utama antara "Tata Kelola Keamanan" (Security Governance) dan "Manajemen Keamanan" (Security Management) adalah: {
+    =Tata kelola menentukan arah dan strategi, manajemen melaksanakan arah tersebut.
+    ~Tata kelola dilakukan oleh staf TI, manajemen dilakukan oleh vendor.
+    ~Tata kelola berfokus pada teknologi, manajemen berfokus pada proses.
+    ~Tidak ada perbedaan; keduanya adalah tugas harian manajer keamanan.
+}
+
+Q3 Metrik keamanan informasi (Security Metrics) yang paling relevan untuk dilaporkan kepada Dewan Direksi adalah: {
+    =Dampak insiden keamanan terhadap pencapaian tujuan bisnis organisasi.
+    ~Jumlah total virus yang berhasil diblokir oleh sistem antivirus bulan ini.
+    ~Persentase penggunaan CPU pada server firewall utama.
+    ~Jumlah email spam yang ditolak oleh gerbang email (email gateway).
+}
+
+Q4 Manakah yang merupakan contoh penyelarasan keamanan siber dengan tujuan bisnis (Business Alignment)? {
+    =Merancang kontrol enkripsi baru untuk mendukung peluncuran layanan perbankan seluler.
+    ~Memblokir semua akses ke media sosial karena manajer TI tidak menyukainya.
+    ~Membeli perangkat keamanan hanya karena sedang ada diskon besar dari vendor.
+    ~Mengharuskan pengguna mengubah kata sandi setiap hari agar sistem aman.
+}
+
+Q5 Siapa yang bertanggung jawab akhir (Ultimate Accountability) atas risiko keamanan informasi di suatu perusahaan? {
+    =Dewan Direksi (Board of Directors).
+    ~Chief Information Security Officer (CISO).
+    ~Manajer Audit Sistem Informasi.
+    ~Penyedia layanan cloud (Cloud Service Provider).
+}
+
+Q6 Kerangka kerja tata kelola yang paling banyak digunakan untuk menyelaraskan TI dan keamanan dengan tujuan bisnis adalah: {
+    =COBIT (Control Objectives for Information and Related Technology).
+    ~OSI Model (Open Systems Interconnection).
+    ~SDLC (Software Development Life Cycle).
+    ~TCP/IP (Transmission Control Protocol/Internet Protocol).
+}
+
+Q7 Dokumen tingkat tertinggi dalam hierarki keamanan informasi yang mencerminkan "Tone at the Top" adalah: {
+    =Kebijakan Keamanan Informasi (Information Security Policy).
+    ~Standar Konfigurasi Firewall.
+    ~Prosedur Pemulihan Bencana (Disaster Recovery Procedure).
+    ~Panduan Penggunaan Kata Sandi (Password Guidelines).
+}
+
+Q8 Apa konsekuensi utama jika kebijakan keamanan siber tidak ditinjau secara berkala? {
+    =Kebijakan tersebut menjadi usang dan tidak mampu mengatasi ancaman atau teknologi baru.
+    ~Kertas dokumen kebijakan akan rusak jika dibiarkan terlalu lama di lemari.
+    ~Karyawan akan otomatis lupa dengan isi dari kebijakan tersebut.
+    ~Pemerintah akan langsung mencabut izin usaha dari organisasi tersebut.
+}
+
+Q9 Dalam hierarki dokumen keamanan, "Standar" (Standard) berbeda dengan "Pedoman" (Guideline) karena: {
+    =Standar bersifat wajib (mandatory), sedangkan pedoman bersifat saran/praktik terbaik (discretionary).
+    ~Standar dibuat oleh vendor, sedangkan pedoman dibuat oleh internal perusahaan.
+    ~Standar hanya berlaku untuk perangkat keras, pedoman untuk perangkat lunak.
+    ~Standar memiliki batas waktu kadaluwarsa, pedoman berlaku selamanya.
+}
+
+Q10 Chief Information Security Officer (CISO) sebaiknya melapor kepada siapa agar memiliki independensi yang cukup dari operasional TI? {
+    =Chief Executive Officer (CEO) atau Chief Risk Officer (CRO).
+    ~Chief Information Officer (CIO).
+    ~Administrator Jaringan (Network Administrator).
+    ~Kepala Pusat Bantuan TI (Help Desk Manager).
+}
+
+Q11 Tujuan pembentukan "Information Security Steering Committee" adalah: {
+    =Memastikan program keamanan selaras dengan tujuan bisnis dan mendapatkan sumber daya yang cukup.
+    ~Menulis baris kode untuk memperbaiki celah keamanan pada aplikasi web internal.
+    ~Melakukan pemantauan lalu lintas jaringan dari peretas secara real-time.
+    ~Melakukan instalasi kamera CCTV di seluruh koridor gedung perusahaan.
+}
+
+Q12 Keanggotaan "Information Security Steering Committee" paling baik terdiri dari: {
+    =Perwakilan dari manajemen eksekutif, unit bisnis, TI, SDM, dan Legal.
+    ~Hanya staf teknis dari departemen keamanan siber dan jaringan.
+    ~Hanya auditor internal dan auditor eksternal.
+    ~Hanya penyedia layanan pihak ketiga (vendor keamanan).
+}
+
+Q13 Manakah yang menggambarkan "Risk Appetite" (Selera Risiko) dalam konteks keamanan informasi? {
+    =Tingkat risiko keamanan maksimal yang bersedia diterima manajemen dalam mengejar tujuan bisnis.
+    ~Keinginan karyawan untuk melanggar aturan keamanan demi kenyamanan kerja.
+    ~Nafsu peretas untuk mencuri data dari perusahaan multinasional.
+    ~Jumlah asuransi siber yang dibeli perusahaan pada tahun tertentu.
+}
+
+Q14 Apa langkah PERTAMA yang harus dilakukan dalam Manajemen Risiko Keamanan Informasi? {
+    =Melakukan identifikasi aset informasi dan nilainya bagi organisasi.
+    ~Membeli sistem pencegahan intrusi (IPS) tercanggih.
+    ~Menghukum karyawan yang terkena serangan phishing.
+    ~Melakukan uji penetrasi (penetration testing) pada aplikasi web.
+}
+
+Q15 Jika biaya untuk menerapkan kontrol keamanan lebih besar daripada nilai aset yang dilindungi, keputusan tata kelola yang paling tepat adalah: {
+    =Menerima risiko (Risk Acceptance) setelah disetujui secara formal oleh manajemen.
+    ~Menghancurkan aset tersebut agar tidak bisa dicuri.
+    ~Tetap membeli kontrol tersebut tanpa mempedulikan biaya.
+    ~Memanipulasi nilai laporan keuangan agar terlihat menguntungkan.
+}
+
+Q16 "Risk Transfer" (Transfer Risiko) keamanan siber paling umum dilakukan dengan cara: {
+    =Membeli polis asuransi siber (Cyber Insurance).
+    ~Menyembunyikan server rahasia di gedung milik kompetitor.
+    ~Membuat pernyataan palsu kepada publik bahwa sistem aman.
+    ~Menerapkan aturan enkripsi 256-bit pada basis data.
+}
+
+Q17 Dalam mengevaluasi risiko keamanan dari penyedia pihak ketiga (Vendor), organisasi harus meminta laporan audit independen seperti: {
+    =Laporan SOC 2 Type II (Service Organization Control).
+    ~Sertifikat garansi penggantian perangkat keras.
+    ~Daftar harga diskon produk untuk tahun depan.
+    ~Profil akun media sosial dari direktur perusahaan vendor tersebut.
+}
+
+Q18 Risiko keamanan yang terjadi akibat kurangnya pengawasan terhadap karyawan yang telah mengundurkan diri (terminated) adalah: {
+    =Akses tidak sah menggunakan kredensial lama (Orphaned Accounts).
+    ~Sistem akan bekerja lebih cepat karena pengguna berkurang.
+    ~Pencurian kursi dan meja kerja oleh mantan karyawan.
+    ~Berkurangnya jumlah virus di dalam jaringan perusahaan.
+}
+
+Q19 "Acceptable Use Policy" (AUP) paling penting bagi keamanan karena menetapkan: {
+    =Ekspektasi perilaku pengguna yang diizinkan dan dilarang saat menggunakan aset TI perusahaan.
+    ~Hukuman fisik bagi karyawan yang merusak komputer kantor.
+    ~Harga denda jika karyawan menghilangkan kartu akses gedung.
+    ~Berapa banyak kapasitas hard disk yang boleh digunakan karyawan.
+}
+
+Q20 Pelanggaran terhadap hukum privasi data global (seperti GDPR Eropa) dapat menyebabkan: {
+    =Denda finansial yang sangat besar dan kerusakan reputasi organisasi.
+    ~Organisasi tersebut akan diberikan penghargaan oleh pemerintah lokal.
+    ~Peretas akan berhenti menyerang sistem organisasi tersebut.
+    ~Auditor internal akan kehilangan sertifikasi profesional mereka.
+}
+
+Q21 Pengelolaan SDM untuk keamanan siber mensyaratkan dilakukannya "Background Check" yang bertujuan untuk: {
+    =Mengurangi risiko ancaman dari dalam (Insider Threat) dengan memverifikasi integritas pelamar.
+    ~Mengetahui apakah pelamar memiliki keluarga yang bekerja di pemerintahan.
+    ~Menentukan tingkat gaji pelamar berdasarkan gaya hidup mereka sebelumnya.
+    ~Melihat apakah pelamar memiliki pengalaman bermain game peretasan komputer.
+}
+
+Q22 Konsep "Pemisahan Tugas" (Segregation of Duties) dalam keamanan siber diterapkan untuk: {
+    =Mencegah satu individu memiliki kewenangan penuh untuk melakukan dan menyembunyikan tindakan berbahaya.
+    ~Memastikan semua karyawan tidak saling berbicara saat bekerja.
+    ~Membagi biaya pelatihan keamanan siber menjadi lebih murah.
+    ~Memungkinkan auditor melakukan pemeriksaan dengan lebih santai.
+}
+
+Q23 Program Pelatihan Kesadaran Keamanan (Security Awareness Training) paling efektif jika: {
+    =Disesuaikan dengan peran karyawan dan dilakukan secara berkelanjutan.
+    ~Hanya dilakukan sekali seumur hidup saat karyawan baru masuk.
+    ~Berisi istilah-istilah teknis yang sangat sulit agar terlihat serius.
+    ~Hanya diwajibkan bagi karyawan tingkat manajer ke bawah.
+}
+
+Q24 "Job Rotation" (Rotasi Pekerjaan) dalam departemen keamanan TI bermanfaat untuk: {
+    =Mendeteksi kecurangan (fraud) dan meminimalkan risiko ketergantungan pada satu orang (Key Person Risk).
+    ~Membuat karyawan tidak memiliki waktu luang untuk beristirahat.
+    ~Menurunkan biaya asuransi kesehatan karyawan secara umum.
+    ~Memastikan tidak ada orang yang ahli dalam satu bidang keamanan.
+}
+
+Q25 Jika organisasi memutuskan untuk melakukan outsourcing pusat operasi keamanan (SOC), risiko keamanan apa yang tertinggal pada organisasi tersebut? {
+    =Risiko Residual (Residual Risk) dan Akuntabilitas Kepemilikan Risiko.
+    ~Risiko Pengembangan Perangkat Lunak Secara Keseluruhan.
+    ~Risiko Kebakaran di Fasilitas Milik Vendor SOC tersebut.
+    ~Tidak ada risiko sama sekali; semua berpindah ke vendor SOC.
+}
+
+Q26 Apa kegunaan dari "Non-Disclosure Agreement" (NDA) dengan kontraktor pihak ketiga? {
+    =Melindungi kerahasiaan aset informasi organisasi dengan kekuatan hukum.
+    ~Mencegah kontraktor tersebut bekerja di perusahaan lain selamanya.
+    ~Memaksa kontraktor memberikan diskon harga jasa mereka.
+    ~Menjamin kontraktor akan menyelesaikan pekerjaan sebelum tenggat waktu.
+}
+
+Q27 Dalam manajemen keamanan, "Asset Inventory" (Inventaris Aset) yang akurat sangat krusial karena: {
+    =Kita tidak dapat melindungi aset jika kita tidak mengetahui keberadaannya.
+    ~Kertas label inventaris membuat perangkat keras terlihat lebih profesional.
+    ~Regulator mengharuskan organisasi menjual aset yang sudah tua.
+    ~Auditor eksternal selalu mencuri aset yang tidak terdaftar di inventaris.
+}
+
+Q28 Perbedaan utama antara "Data Owner" (Pemilik Data) dan "Data Custodian" (Penjaga Data) adalah: {
+    =Owner menentukan klasifikasi data, Custodian mengimplementasikan kontrol pengamanannya (contoh: backup).
+    ~Owner adalah orang yang meretas data, Custodian adalah orang yang melaporkannya.
+    ~Owner bekerja di departemen TI, Custodian bekerja di departemen bisnis.
+    ~Owner menjual data ke publik, Custodian membelinya kembali.
+}
+
+Q29 Apa manfaat melakukan "Benchmarking" keamanan informasi dengan perusahaan lain di industri yang sama? {
+    =Mengevaluasi tingkat kematangan postur keamanan organisasi dibandingkan dengan standar industri.
+    ~Menemukan kelemahan pesaing untuk kemudian diretas dan dicuri datanya.
+    ~Memaksa karyawan pesaing untuk pindah kerja ke perusahaan kita.
+    ~Mengurangi biaya pembayaran pajak kepada pemerintah setempat.
+}
+
+Q30 "Maturity Model" (Model Kematangan) seperti CMMI, jika diterapkan pada keamanan siber, digunakan untuk: {
+    =Mengukur sejauh mana proses keamanan telah dioptimalkan dan dikelola dengan baik.
+    ~Menghitung rata-rata usia biologis dari seluruh staf departemen keamanan TI.
+    ~Mengevaluasi apakah perangkat keras telah mencapai usia kadaluarsa (End of Life).
+    ~Menentukan durasi waktu yang dibutuhkan peretas untuk menembus jaringan.
+}
+
+Q31 Kebijakan yang mewajibkan karyawan untuk segera menghapus dokumen rahasia dari meja kerja mereka disebut: {
+    =Clean Desk Policy.
+    ~Bring Your Own Device (BYOD) Policy.
+    ~Acceptable Use Policy.
+    ~Remote Work Policy.
+}
+
+Q32 Indikator tata kelola keamanan yang buruk adalah ketika: {
+    =Keputusan tentang perlindungan data sepenuhnya diserahkan kepada staf teknis junior.
+    ~Organisasi mempekerjakan konsultan keamanan independen setahun sekali.
+    ~Komite pengarah keamanan bertemu setiap kuartal untuk membahas risiko.
+    ~CISO rutin memberikan laporan postur keamanan kepada CEO.
+}
+
+Q33 Evaluasi terhadap kepatuhan peraturan keamanan siber (Regulatory Compliance) bertujuan untuk memastikan bahwa: {
+    =Organisasi tidak melanggar hukum yang dapat berujung pada denda atau sanksi operasional.
+    ~Organisasi membayar biaya langganan internet bulanan tepat waktu.
+    ~Karyawan menggunakan seragam yang sesuai dengan aturan kantor.
+    ~Perusahaan asuransi memberikan diskon premi secara otomatis setiap tahun.
+}
+
+Q34 Konsep "Defense in Depth" (Pertahanan Berlapis) dalam strategi keamanan berarti: {
+    =Menggunakan beberapa lapisan kontrol pengamanan sehingga jika satu gagal, lapisan lain akan melindungi.
+    ~Memasang firewall di tempat yang sangat dalam di bawah tanah gedung perusahaan.
+    ~Menugaskan semua staf keamanan untuk bekerja pada shift malam saja.
+    ~Hanya bergantung pada satu perangkat enkripsi tingkat militer yang sangat mahal.
+}
+
+Q35 Tata kelola "Bring Your Own Device" (BYOD) harus dikendalikan secara ketat karena: {
+    =Penggabungan data pribadi dan data perusahaan pada satu perangkat meningkatkan risiko kebocoran.
+    ~Organisasi harus membayar tagihan pulsa telepon seluler milik semua karyawan.
+    ~Karyawan akan selalu lupa membawa charger perangkat mereka ke kantor.
+    ~Warna perangkat pribadi karyawan mungkin merusak estetika desain ruangan kerja.
+}
+
+Q36 Manakah alat pengukuran kinerja yang paling baik untuk mengintegrasikan metrik keamanan dengan metrik bisnis? {
+    =Balanced Scorecard.
+    ~Gantt Chart.
+    ~Fishbone Diagram.
+    ~Flowchart.
+}
+
+Q37 Dalam konteks tata kelola keamanan, "Value Delivery" (Penyampaian Nilai) berarti: {
+    =Investasi keamanan siber memberikan manfaat yang proporsional dalam melindungi nilai bisnis organisasi.
+    ~Staf keamanan TI bersedia bekerja lembur tanpa dibayar demi perusahaan.
+    ~Organisasi dapat menjual teknologi keamanan buatannya sendiri ke perusahaan pesaing.
+    ~Peretas memberikan nilai tebusan yang lebih rendah jika perusahaan mau bernegosiasi.
+}
+
+Q38 "Business Impact Analysis" (BIA) dalam manajemen keamanan digunakan untuk menentukan: {
+    =Kekritisan sistem informasi dan prioritas pemulihannya jika terjadi insiden keamanan besar.
+    ~Daftar aset fisik kantor yang akan dijual jika perusahaan mengalami kebangkrutan.
+    ~Dampak dari perubahan logo perusahaan terhadap penjualan di pasar saham global.
+    ~Berapa banyak karyawan yang akan dipecat jika perusahaan mengalami kerugian.
+}
+
+Q39 Kebijakan keamanan organisasi yang baik harus memiliki karakteristik: {
+    =Ditulis dengan bahasa yang jelas, dapat ditegakkan (enforceable), dan didukung sanksi pelanggaran.
+    ~Berjumlah ribuan halaman agar terlihat sangat komprehensif dan serius di mata auditor.
+    ~Ditulis hanya menggunakan kode biner agar peretas tidak dapat membacanya.
+    ~Diperbarui setiap hari oleh direktur tanpa perlu diumumkan kepada karyawan lain.
+}
+
+Q40 Auditor SI meninjau bagan organisasi (Organization Chart) untuk mengevaluasi: {
+    =Pemisahan tugas, garis pelaporan keamanan, dan potensi konflik kepentingan.
+    ~Desain grafis dan pemilihan warna pada bagan struktur tersebut.
+    ~Jumlah foto karyawan yang memiliki resolusi tinggi pada bagan.
+    ~Siapa staf yang memiliki nama terpanjang di departemen keamanan informasi.
+}
+
+Q41 Tujuan utama dari "Threat Intelligence" dalam manajemen keamanan adalah: {
+    =Memberikan wawasan proaktif mengenai taktik, teknik, dan prosedur (TTP) serangan terbaru dari musuh.
+    ~Menilai tingkat kecerdasan (IQ) dari seluruh karyawan di departemen keamanan TI.
+    ~Mengancam karyawan yang malas agar bekerja lebih rajin di kantor.
+    ~Menghafal nama-nama peretas terkenal dari seluruh dunia sebagai pengetahuan umum.
+}
+
+Q42 "Right to Audit Clause" dalam kontrak vendor cloud memungkinkan organisasi untuk: {
+    =Memverifikasi bahwa penyedia cloud mematuhi kontrol keamanan yang disepakati dalam kontrak.
+    ~Melarang vendor cloud untuk mencari klien lain di luar organisasi.
+    ~Menguasai kepemilikan penuh atas perusahaan vendor cloud tersebut kapan saja.
+    ~Membatalkan pembayaran secara sepihak jika layanan sempat mati selama lima menit.
+}
+
+Q43 Apa yang dimaksud dengan "Shadow IT" dan mengapa hal ini menjadi masalah tata kelola keamanan? {
+    =Penggunaan sistem TI oleh unit bisnis tanpa persetujuan TI resmi, menyebabkan data tidak terlindungi secara standar.
+    ~Sistem keamanan yang bekerja sangat rahasia seperti bayangan sehingga sangat aman dari peretas.
+    ~Perusahaan yang menjual layanan cloud bayangan yang tidak memiliki alamat fisik di dunia nyata.
+    ~Perangkat keras yang ditempatkan di ruangan gelap agar tidak kepanasan.
+}
+
+Q44 Jika CISO menemukan bahwa dana untuk proyek keamanan siber kritis dipotong oleh CFO, langkah yang paling tepat adalah: {
+    =Menyajikan analisis risiko (Risk Analysis) tentang potensi dampak finansial jika kontrol tersebut tidak didanai.
+    ~Secara diam-diam mencuri anggaran dari departemen pemasaran untuk proyek tersebut.
+    ~Menyerang sistem keuangan perusahaan untuk membuktikan bahwa anggaran tersebut diperlukan.
+    ~Segera mempublikasikan berita pemotongan anggaran tersebut ke media massa.
+}
+
+Q45 Kebijakan retensi data (Data Retention Policy) menetapkan: {
+    =Berapa lama data harus disimpan untuk memenuhi kebutuhan bisnis/hukum sebelum dihancurkan dengan aman.
+    ~Berapa banyak kapasitas hard disk yang boleh digunakan karyawan untuk menyimpan film.
+    ~Siapa staf yang diizinkan membawa pulang data perusahaan di dalam flashdisk.
+    ~Metode enkripsi apa yang digunakan saat data sedang dikirim melalui jaringan internet.
+}
+
+Q46 Tata kelola keamanan siber yang tangguh selalu melibatkan proses: {
+    =Continuous Monitoring and Improvement (Pemantauan dan Peningkatan Berkelanjutan).
+    ~Penolakan terhadap semua teknologi cloud computing demi keamanan fisik.
+    ~Pemberian hak administratif kepada semua anggota staf untuk fleksibilitas kerja.
+    ~Penutupan total jalur komunikasi internet perusahaan setiap malam.
+}
+
+Q47 Siapa yang seharusnya memberikan persetujuan (Sign-off) akhir terhadap "Information Security Incident Response Plan"? {
+    =Manajemen Eksekutif atau Komite Pengarah TI.
+    ~Staf teknisi jaringan tingkat junior.
+    ~Pihak kepolisian siber setempat.
+    ~Konsultan keamanan eksternal yang dipekerjakan perusahaan.
+}
+
+Q48 Evaluasi budaya keamanan (Security Culture) di suatu organisasi paling baik dinilai melalui: {
+    =Perilaku karyawan sehari-hari dalam mematuhi kebijakan dan pelaporan insiden mencurigakan.
+    ~Seberapa sering karyawan membicarakan tentang film bertema peretas di ruang istirahat.
+    ~Jumlah poster keamanan yang ditempel di dinding kantor pusat.
+    ~Nilai rata-rata kuis keamanan siber yang dikerjakan karyawan dari rumah.
+}
+
+Q49 Peran utama "Legal Counsel" (Konsultan Hukum) dalam komite keamanan siber adalah untuk: {
+    =Memastikan kepatuhan terhadap undang-undang privasi dan memandu implikasi hukum saat terjadi pelanggaran data.
+    ~Memilih merek firewall yang akan digunakan berdasarkan hukum perdagangan internasional.
+    ~Melakukan investigasi teknis mendalam terhadap kode malware yang menyerang sistem.
+    ~Menyiapkan makanan ringan untuk anggota komite selama rapat berlangsung.
+}
+
+Q50 Dalam manajemen aset informasi, klasifikasi aset harus didasarkan pada: {
+    =Nilai bisnis dan tingkat kerahasiaan, integritas, dan ketersediaan yang dibutuhkan.
+    ~Harga beli perangkat keras saat pertama kali dipesan dari pabrik asalnya.
+    ~Bobot fisik perangkat tersebut saat diukur menggunakan timbangan.
+    ~Berapa banyak orang yang menyukai aplikasi perangkat lunak tersebut.
+}
+
+Q51 Penggunaan "Single Sign-On" (SSO) diawasi dalam tata kelola karena dapat meningkatkan kenyamanan pengguna, tetapi memiliki risiko tata kelola utama yaitu: {
+    =Kompromi pada kredensial SSO memberikan penyerang akses langsung ke berbagai sistem yang saling terhubung.
+    ~Pengguna akan lupa cara mengetik karena jarang memasukkan kata sandi.
+    ~Biaya lisensi sistem operasi akan meningkat sepuluh kali lipat akibat SSO.
+    ~SSO membuat komputer berjalan sangat lambat karena harus mengingat banyak hal.
+}
+
+Q52 "Vendor Lock-In" dalam pengadaan teknologi keamanan siber adalah risiko dimana: {
+    =Organisasi menjadi sangat bergantung pada satu vendor dan sulit pindah ke vendor lain tanpa biaya tinggi.
+    ~Karyawan vendor terkunci di dalam ruang server karena pintu ganda otomatis (man-trap).
+    ~Vendor memaksa perusahaan klien untuk memberikan kata sandi administrator mereka.
+    ~Perusahaan tidak diperbolehkan berbicara dengan pihak vendor selama kontrak berjalan.
+}
+
+Q53 Auditor SI yang mengevaluasi strategi keamanan menemukan bahwa tidak ada prosedur "De-provisioning" (Pencabutan Akses). Temuan ini berdampak langsung pada: {
+    =Risiko akses tidak sah oleh mantan karyawan (insider threat residual).
+    ~Risiko kecepatan respon server terhadap serangan "Denial of Service" (DoS).
+    ~Risiko kegagalan pemulihan kaset backup cadangan di lokasi bencana.
+    ~Risiko hilangnya algoritma enkripsi karena masa lisensi habis.
+}
+
+Q54 Manakah yang merupakan contoh penyelarasan regulasi dengan tata kelola keamanan siber untuk industri kesehatan (Health Care)? {
+    =Mematuhi standar HIPAA untuk melindungi data kesehatan pasien.
+    ~Mematuhi standar PCI-DSS untuk mencatat suhu tubuh perawat.
+    ~Menggunakan COBIT 2019 untuk mengobati penyakit pasien.
+    ~Membayar pajak penghasilan tepat waktu kepada negara.
+}
+
+Q55 Kapan strategi keamanan siber suatu perusahaan harus diperbarui secara komprehensif? {
+    =Ketika ada perubahan signifikan dalam model bisnis, strategi bisnis, atau lanskap ancaman siber.
+    ~Setiap kali vendor mengeluarkan versi perangkat lunak firewall terbaru.
+    ~Hanya ketika diminta oleh staf magang yang baru bekerja di departemen TI.
+    ~Tidak perlu diperbarui jika tidak ada karyawan yang dipecat pada tahun tersebut.
+}
+
+Q56 "Change Management" (Manajemen Perubahan) sangat kritis bagi tata kelola keamanan karena: {
+    =Perubahan yang tidak terkelola dapat memperkenalkan celah keamanan baru pada sistem produksi.
+    ~Perubahan akan membuat karyawan merasa stres dan meminta liburan panjang.
+    ~Setiap perubahan perangkat lunak harus dilaporkan kepada Presiden negara tersebut.
+    ~Manajer TI harus selalu mengganti kemejanya setiap kali ada pembaruan perangkat.
+}
+
+Q57 Manakah dari berikut ini yang merupakan kelemahan dari strategi keamanan reaktif (Reactive Security Strategy)? {
+    =Organisasi selalu selangkah di belakang penyerang dan hanya bertindak setelah kerusakan terjadi.
+    ~Biaya di awal sangat mahal untuk meramal ancaman di masa depan.
+    ~Membutuhkan alat pemantauan tingkat lanjut yang sangat kompleks.
+    ~Terlalu banyak menghasilkan alarm peringatan yang mengganggu karyawan.
+}
+
+Q58 Penerapan "Least Privilege" (Hak Akses Terkecil) adalah tanggung jawab tata kelola yang dirancang untuk mencegah: {
+    =Pengguna biasa menyalahgunakan hak administratif untuk merusak keamanan sistem.
+    ~Pengguna lupa akan nama pengguna dan kata sandi mereka sendiri di pagi hari.
+    ~Pimpinan eksekutif perusahaan agar tidak terlalu banyak bekerja saat akhir pekan.
+    ~Biaya tagihan listrik melonjak akibat akses penggunaan komputer yang berlebihan.
+}
+
+Q59 Mengapa kebijakan keamanan (Security Policy) harus menggunakan pernyataan bersyarat seperti "Harus" (Must) dan "Wajib" (Shall) dan bukan "Sebaiknya" (Should)? {
+    =Untuk memberikan ketegasan, tidak ambigu, dan dasar bagi penegakan sanksi tata tertib.
+    ~Untuk membuat dokumen terlihat lebih sopan dan bersahabat bagi pengguna muda.
+    ~Agar dokumen tersebut lebih mudah diterjemahkan ke dalam berbagai bahasa asing.
+    ~Agar auditor tidak dapat menemukan kelemahan karena tata bahasanya terlalu kaku.
+}
+
+Q60 Dalam struktur komite tata kelola, mengapa kehadiran "Business Process Owners" (Pemilik Proses Bisnis) sangat penting saat merumuskan keamanan? {
+    =Mereka paling memahami nilai informasi dan dampak gangguan sistem terhadap layanan bisnis nyata.
+    ~Mereka memiliki keahlian teknis terbaik dalam melakukan enkripsi basis data pelanggan.
+    ~Mereka adalah pihak yang bertugas melakukan instalasi perangkat lunak antivirus di kantor cabang.
+    ~Agar mereka bisa disalahkan sepenuhnya apabila terjadi serangan siber dari pihak asing.
+}
+
+Q61 "IT Asset Disposal Policy" (Kebijakan Pembuangan Aset TI) di tingkat tata kelola digunakan untuk mengendalikan risiko: {
+    =Kebocoran data sensitif dari media penyimpanan yang dibuang atau dijual ke publik.
+    ~Pencemaran lingkungan akibat kabel plastik yang dibakar secara sembarangan di hutan.
+    ~Biaya pengiriman perangkat keras bekas yang terlalu mahal ke tempat pembuangan.
+    ~Kerugian finansial karena perusahaan tidak mendaur ulang casing komputer bekas.
+}
+
+Q62 "Security Exception Management" (Manajemen Pengecualian Keamanan) adalah proses formal yang memungkinkan bisnis untuk: {
+    =Menyimpang dari kebijakan keamanan untuk sementara waktu jika didukung justifikasi bisnis dan mitigasi risiko kompensasi.
+    ~Mengizinkan dewan direksi untuk meretas sistem perusahaan mereka sendiri tanpa dikenakan hukuman.
+    ~Menghapus semua file log sistem keamanan ketika penyimpanan hampir penuh di akhir minggu kerja.
+    ~Memaafkan peretas siber eksternal jika mereka mengembalikan data yang telah mereka curi tepat waktu.
+}
+
+Q63 Apa tanggung jawab utama "Chief Privacy Officer" (CPO) bila dibandingkan dengan "Chief Information Security Officer" (CISO)? {
+    =CPO berfokus pada kepatuhan hak privasi data pribadi, CISO berfokus pada pengamanan teknis dan proses data tersebut.
+    ~CPO bertugas menutup pintu kantor untuk privasi, CISO bertugas mengunci jaringan internet dari publik.
+    ~CPO lebih berkuasa daripada CISO dalam menentukan merek server apa yang harus dibeli oleh departemen TI.
+    ~Tidak ada perbedaan; kedua jabatan tersebut memiliki deskripsi pekerjaan yang sama persis di setiap organisasi.
+}
+
+Q64 "Key Performance Indicator" (KPI) untuk program pelatihan kesadaran keamanan yang paling relevan adalah: {
+    =Penurunan persentase karyawan yang tertipu atau mengklik simulasi serangan email phishing internal.
+    ~Jumlah halaman presentasi PowerPoint yang ditunjukkan pelatih kepada karyawan selama satu sesi kelas.
+    ~Total waktu yang dihabiskan karyawan di kantin setelah selesai mengikuti acara pelatihan keamanan.
+    ~Peningkatan kecepatan karyawan dalam mengetik kata sandi mereka di layar masuk komputer setiap pagi.
+}
+
+Q65 Untuk menghindari sanksi regulasi, tata kelola keamanan harus terintegrasi erat dengan fungsi pengawasan hukum dan: {
+    =Kepatuhan (Compliance).
+    ~Penjualan (Sales).
+    ~Pemeliharaan Gedung (Facility Management).
+    ~Pemasaran Digital (Digital Marketing).
+}
+
+Q66 Manajemen anggaran (Budgeting) keamanan informasi terbaik harus didasarkan pada: {
+    =Penilaian risiko ancaman yang dikuantifikasi dan analisis biaya-manfaat (Cost-Benefit Analysis).
+    ~Menyalin persis anggaran keamanan yang digunakan oleh perusahaan kompetitor di industri sejenis.
+    ~Menghabiskan seluruh sisa anggaran operasional tahunan perusahaan tanpa perencanaan yang matang.
+    ~Perkiraan sembarangan yang disodorkan oleh vendor penjualan perangkat keras termahal di pameran TI.
+}
+
+Q67 Apa keuntungan "Security Awareness Training" bagi postur keamanan keseluruhan suatu organisasi? {
+    =Mengubah karyawan dari mata rantai terlemah menjadi garis pertahanan pertama melawan serangan sosial.
+    ~Membuat staf TI memiliki banyak waktu luang karena pengguna sudah bisa menghapus virus mereka sendiri.
+    ~Menjamin secara absolut bahwa organisasi tidak akan pernah bisa diretas selama seratus tahun ke depan.
+    ~Meningkatkan produktivitas kerja fisik karyawan karena mereka dilarang membuka email sama sekali.
+}
+
+Q68 Mengapa "Audit Committee" dari dewan direksi sering kali bertanggung jawab atas peninjauan keamanan siber tingkat tinggi? {
+    =Karena insiden keamanan siber memiliki potensi material yang dapat merusak pelaporan keuangan dan nilai saham.
+    ~Karena anggota komite audit biasanya adalah mantan peretas profesional (hacker) yang ahli dalam dunia teknologi.
+    ~Karena hanya komite audit yang memiliki wewenang untuk menangkap dan memenjarakan penjahat siber dari luar.
+    ~Karena komite audit senang membaca laporan teknis operasional TI yang berisi kode-kode rumit setiap harinya.
+}
+
+Q69 "Return on Security Investment" (ROSI) adalah metrik tata kelola yang sulit diukur, namun fungsinya adalah untuk: {
+    =Menunjukkan nilai finansial dari risiko yang berhasil dihindari berkat penerapan solusi kontrol pengamanan tersebut.
+    ~Menghitung berapa banyak uang yang dihasilkan peretas saat mereka merusak sistem e-commerce milik perusahaan.
+    ~Menghitung persentase keuntungan penjualan dari perusahaan asuransi jiwa yang melindungi jiwa karyawan staf TI.
+    ~Menentukan harga sewa perangkat keras keamanan jika suatu hari nanti organisasi memutuskan untuk menyewakannya.
+}
+
+Q70 Manajemen Risiko Pihak Ketiga (Third-Party Risk Management - TPRM) pada keamanan siber mensyaratkan: {
+    =Evaluasi keamanan yang ketat sebelum orientasi (onboarding), dalam klausul kontrak, dan pemantauan terus-menerus.
+    ~Memberikan kata sandi administrator utama perusahaan kepada seluruh mitra vendor pihak ketiga demi keterbukaan data.
+    ~Membeli semua perangkat lunak bisnis hanya dari satu perusahaan tunggal terbesar di dunia untuk menghindari risiko.
+    ~Meminta semua staf dari perusahaan vendor untuk dipindahkan menjadi staf internal sementara waktu selama proyek.
+}
+
+Q71 Jika sebuah organisasi tunduk pada standar Payment Card Industry Data Security Standard (PCI DSS), tata kelola keamanan harus memastikan perlindungan terhadap data: {
+    =Kartu Pembayaran (seperti nomor kartu kredit dan debit pelanggan).
+    ~Kesehatan Pasien (seperti riwayat medis dan resep obat pasien dokter).
+    ~Pendidikan Siswa (seperti nilai rapor dan ijazah sekolah dasar anak).
+    ~Pertahanan Militer (seperti kode peluncuran rudal rahasia negara fiksi).
+}
+
+Q72 Peran "Data Steward" dalam tata kelola keamanan siber membantu untuk: {
+    =Memastikan kualitas, keamanan, dan klasifikasi data diterapkan dengan benar sehari-hari sesuai arahan Pemilik Data.
+    ~Memasak makanan dan minuman bagi tim ahli data saat mereka bekerja lembur malam memulihkan server database.
+    ~Menyembunyikan data perusahaan dari pantauan tim auditor eksternal yang diutus oleh regulator industri setempat.
+    ~Melakukan pemusnahan massal pada seluruh rekaman pelanggan setia perusahaan setiap kali tahun fiskal berakhir.
+}
+
+Q73 Standar keamanan mana yang paling dikenal secara global dan sering dijadikan sertifikasi sistem manajemen keamanan informasi (ISMS) suatu perusahaan? {
+    =ISO/IEC 27001.
+    ~IEEE 802.11.
+    ~HTML5.
+    ~ITIL v4.
+}
+
+Q74 Dalam tata kelola keamanan, konsep "Need to Know" berarti bahwa akses diberikan: {
+    =Hanya apabila pengguna memiliki kebutuhan bisnis yang sah dan sangat spesifik untuk melihat data tertentu tersebut.
+    ~Kepada siapa saja yang penasaran dan memiliki keberanian untuk bertanya langsung kepada petugas keamanan informasi.
+    ~Kepada semua manajer di tingkat eksekutif secara otomatis meskipun data tersebut bukan urusan divisi kerja mereka.
+    ~Hanya kepada auditor eksternal yang dibayar mahal oleh perusahaan untuk mencari kesalahan dalam operasional rutin.
+}
+
+Q75 Kelemahan signifikan dari pendekatan "Tick-the-Box Compliance" (Kepatuhan hanya untuk sekadar centang daftar periksa) adalah: {
+    =Organisasi mungkin lolos audit kepatuhan, tetapi secara praktis tetap sangat rentan terhadap serangan ancaman dunia nyata.
+    ~Auditor akan sangat kesulitan dan menghabiskan banyak tinta bolpoin saat harus mencentang kotak-kotak tersebut.
+    ~Dewan direksi akan merasa terlalu aman dan memberikan bonus gaji secara berlebihan kepada seluruh departemen TI.
+    ~Proses sertifikasi internasional tersebut akan langsung ditolak oleh badan akreditasi yang menggunakan sistem penilaian lain.
+}
+
+Q76 Dalam rencana penanganan insiden (Incident Response Plan) yang baik, tugas "Public Relations / Communications Team" adalah: {
+    =Mengelola arus informasi ke media publik, pelanggan, dan regulator dengan pesan yang akurat dan tepat waktu untuk menjaga reputasi.
+    ~Secara diam-diam memutuskan kabel jaringan pusat data utama agar penyerang tidak dapat mengekstrak data organisasi ke luar negeri.
+    ~Melakukan peretasan balik ke infrastruktur penyerang sebagai bentuk pembalasan dendam (hack back) secara terencana dan sistematis.
+    ~Menyembunyikan informasi insiden tersebut dari pimpinan perusahaan agar mereka tidak panik dan merusak kinerja saham di pasaran.
+}
+
+Q77 Apa peran "Crisis Management Team" (Tim Manajemen Krisis) dari perspektif tata kelola di tingkat dewan? {
+    =Mengambil keputusan strategis tingkat tinggi (seperti alokasi dana darurat atau persetujuan deklarasi bencana alam) selama insiden besar.
+    ~Memperbaiki perangkat keras switch dan router yang rusak di dalam fasilitas pusat data darurat selama badai besar menerpa lokasi tersebut.
+    ~Menghitung total lembur jam kerja dari semua personel TI yang terlibat dalam perbaikan sistem dan membayarkannya secara tunai langsung.
+    ~Menulis baris-baris kode baru untuk membangun sistem pelaporan internal darurat sambil memandu kendaraan pemadam kebakaran di jalanan.
+}
+
+Q78 Dalam pengembangan strategi keamanan TI, pendekatan "Top-Down" bermaksud bahwa strategi keamanan: {
+    =Diarahkan, didukung, dan dicontohkan dari manajemen eksekutif turun ke jenjang operasional paling bawah.
+    ~Dibuat oleh staf teknis level bawah yang naik pangkat secara bertahap menuju jajaran kepemimpinan paling puncak.
+    ~Dibangun berdasarkan letak geografis fasilitas, dimulai dari gedung lantai teratas menuju ke fasilitas di lantai dasar.
+    ~Berpusat pada peningkatan kualitas perangkat keras di atas rak server yang tinggi agar terhindar dari banjir ringan.
+}
+
+Q79 "Security Log Retention Policy" (Kebijakan Retensi Log Keamanan) sangat bergantung pada keseimbangan tata kelola antara kebutuhan penyelidikan keamanan dengan: {
+    =Biaya kapasitas ruang penyimpanan dan kepatuhan terhadap regulasi privasi mengenai jangka waktu penahanan data pribadi.
+    ~Jumlah tinta printer dan kertas laporan yang diperlukan jika seluruh log tersebut suatu saat dicetak secara fisik ke kantor pusat.
+    ~Kelancaran aktivitas karyawan saat bermain video game daring yang menggunakan jalur komunikasi (bandwidth) dari jaringan bersama.
+    ~Keinginan para peretas dari internet untuk membaca log perusahaan karena jika tidak segera dihapus maka mereka akan lebih leluasa.
+}
+
+Q80 "Service Level Agreement" (SLA) untuk penyedia layanan keamanan (Managed Security Service Provider/MSSP) harus menetapkan: {
+    =Waktu respons insiden (response time) yang terukur dan ketersediaan layanan keamanan secara terus-menerus.
+    ~Merek pakaian kerja atau seragam spesifik yang harus digunakan oleh karyawan MSSP tersebut saat mengunjungi organisasi klien.
+    ~Harga diskon produk keamanan jika klien memutuskan untuk merekomendasikan layanan tersebut ke kompetitor industri lain.
+    ~Keputusan politik atau kebijakan personal dari CEO MSSP agar perusahaan klien bisa menirunya untuk mendapatkan publikasi.
+}
+
+Q81 "Continuous Vulnerability Management" (Manajemen Kerentanan Berkelanjutan) adalah konsep tata kelola modern yang mengutamakan: {
+    =Pemindaian dan mitigasi kerentanan keamanan tanpa henti karena ancaman baru muncul hampir setiap saat dalam sehari.
+    ~Pelaksanaan pengujian keamanan tahunan hanya satu kali setiap menjelang kedatangan auditor eksternal ke lokasi perusahaan.
+    ~Penambahan kelemahan sistem secara perlahan-lahan agar perusahaan bisa menguji kemampuan pertahanan alami staf jaringan.
+    ~Kepercayaan penuh kepada semua pembaruan otomatis yang dirilis oleh pihak ketiga tanpa melalui tahap uji coba sama sekali.
+}
+
+Q82 Mengapa "Threat Modeling" (Pemodelan Ancaman) penting dimasukkan ke dalam siklus tata kelola pengembangan produk? {
+    =Untuk mengidentifikasi potensi risiko dan merancang mitigasi keamanan sejak awal fase arsitektur produk perangkat lunak.
+    ~Untuk menentukan karakter fiksi mana yang paling menyeramkan untuk digunakan dalam materi presentasi kesadaran keamanan staf.
+    ~Agar tim pengembang dapat menyembunyikan ancaman di dalam perangkat lunak tersebut dan memeras pelanggan untuk keuntungan.
+    ~Sebagai sarana bagi manajer proyek keamanan siber untuk berlatih desain gambar digital dan perangkat lunak visual artistik 3D.
+}
+
+Q83 Dalam "Identity Governance", proses "Recertification" (Sertifikasi Ulang Hak Akses) secara periodik mencegah akumulasi hak istimewa berlebih yang dikenal sebagai fenomena: {
+    =Privilege Creep (perluasan akses seiring waktu karena pergantian peran tanpa pencabutan hak lama).
+    ~Buffer Overflow (kelebihan memori sementara akibat pengguna mengakses sistem secara bersaman).
+    ~Social Engineering (penipuan berbasis psikologis kepada staf agar mereka merasa bersalah secara mental).
+    ~Scope Creep (perluasan cakupan proyek pengembangan dari tujuan awalnya hingga memakan tambahan biaya).
+}
+
+Q84 "Mobile Device Management" (MDM) adalah alat tata kelola yang efektif untuk menegakkan kebijakan terkait dengan model lingkungan kerja: {
+    =Bring Your Own Device (BYOD) - menggunakan perangkat pribadi untuk pekerjaan kantor secara aman terkendali.
+    ~Clean Desk Policy (CDP) - memastikan bahwa tidak ada secarik kertas pun tertinggal di atas meja staf malam hari.
+    ~Job Rotation (JR) - memastikan setiap karyawan dipindahkan ke divisi lain tanpa pemberitahuan sebelumnya sama sekali.
+    ~Two-Person Rule (TPR) - mensyaratkan dua alat perangkat seluler harus ditekan kodenya pada saat yang sangat bersamaan.
+}
+
+Q85 Kebijakan Kata Sandi (Password Policy) di tingkat tata kelola modern (seperti NIST guidelines) saat ini lebih mendorong penggunaan: {
+    =Frasa sandi (Passphrase) yang lebih panjang, multi-factor authentication (MFA), dan tidak mewajibkan ganti sandi paksa tanpa alasan.
+    ~Kata sandi pendek terdiri dari maksimal 6 karakter tanpa kombinasi apa pun asalkan diganti setiap minggu tanpa batas.
+    ~Penghapusan seluruh sistem kata sandi sepenuhnya dan hanya mengandalkan deteksi senyuman pengguna di depan kamera komputer.
+    ~Kata sandi yang persis sama untuk seluruh akun aplikasi dalam organisasi agar staf tidak kesulitan untuk mengingat sandinya.
+}
+
+Q86 Salah satu indikator terbesar lemahnya "Information Security Governance" (Tata Kelola Keamanan Informasi) adalah ketika keamanan dianggap semata-mata sebagai: {
+    =Hambatan TI (IT Obstacle) dan pemborosan biaya teknis, bukannya sebagai faktor pendorong strategis (Business Enabler) yang kuat.
+    ~Kunci kebangkitan operasional bisnis inovatif abad ke-21 yang menarik lebih banyak pemangku kepentingan strategis eksternal.
+    ~Tanggung jawab setiap lini operasi manajemen untuk selalu waspada akan segala risiko finansial di setiap kegiatan proses perusahaan.
+    ~Faktor penentu kemenangan persaingan pangsa pasar yang dapat menarik perhatian pelanggan untuk terus berlangganan solusi mereka.
+}
+
+Q87 Keputusan strategis untuk membentuk tim peretasan internal tersendiri (Red Team) dibandingkan menyewa vendor luar menunjukkan tingkat kedewasaan organisasi dalam: {
+    =Investasi tata kelola pada kapabilitas deteksi ancaman ofensif tingkat lanjut (Advanced Offensive Security Posture).
+    ~Ketakutan organisasi akan hilangnya perangkat keras yang diambil oleh staf vendor penguji jaringan jika mereka bekerja di kantor.
+    ~Ketidakmampuan organisasi untuk menemukan perusahaan penyedia jasa pengujian jaringan luar yang sesuai dengan dompet perusahaan.
+    ~Tindakan pelarian dari tanggung jawab hukum karena serangan siber tidak dapat dilacak lagi jika menggunakan staf internal asli.
+}
+
+Q88 "Data Privacy Officer" (DPO) adalah sebuah peran khusus tata kelola yang sebagian besar muncul dan didorong oleh regulasi kerangka kerja ketat seperti: {
+    =General Data Protection Regulation (GDPR) di wilayah Uni Eropa.
+    ~Payment Card Industry Data Security Standard (PCI-DSS) dari bank global.
+    ~Sarbanes-Oxley Act (SOX) di perundang-undangan pelaporan keuangan AS.
+    ~Health Insurance Portability and Accountability Act (HIPAA) sektor medis.
+}
+
+Q89 Ketika auditor memeriksa komitmen tata kelola pada perlindungan lingkungan, salah satu bukti utamanya adalah adanya program daur ulang terkelola untuk peralatan keras teknologi siber yang berfokus pada keseimbangan perlindungan data (Media Sanitization) dan: {
+    =Manajemen Limbah Elektronik atau E-Waste Management (Pembuangan perangkat yang ramah lingkungan).
+    ~Manajemen Pemasaran Daur Ulang Visual (Membungkus ulang casing komputer untuk promosi acara).
+    ~Pembuangan Baterai Tanpa Batas (Membuang sisa baterai langsung ke tempat pembuangan sampah laut).
+    ~Pemberian Donasi kepada Peretas Internasional (Mengirimkan peralatan ke luar negeri untuk sumbangan).
+}
+
+Q90 Apa dampak bagi Dewan Direksi jika terjadi kelemahan pengawasan tata kelola keamanan siber (Negligence)? {
+    =Tuntutan hukum pribadi, denda dari lembaga pengawas, serta pemecatan dan jatuhnya kredibilitas merek korporat secara keseluruhan.
+    ~Mereka akan langsung dikirim untuk memimpin departemen operasional pusat data di ruang bawah tanah karena hukuman disipliner manajerial.
+    ~Organisasi tersebut akan secara resmi dinaikkan peringkat keamanan sibernya ke tingkat tertinggi karena berani mengambil risiko besar ekstrem.
+    ~Hanya teguran halus melalui sistem penyampaian keluhan dari pelanggan karena direksi tidak pernah dianggap bersalah pada isu teknis sistem.
+}
+
+Q91 Dalam audit keamanan Vendor, fokus pengujian mengenai "Supply Chain Attack" (Serangan Rantai Pasokan) harus mengarah pada penilaian bagaimana vendor: {
+    =Mengamankan akses mereka sendiri, proses pembaruan piranti lunak, dan bagaimana mereka mengelola keamanan sub-vendor mereka lagi.
+    ~Membeli peralatan pengemasan kardus perlengkapan kirim sehingga tidak ada stiker produk perusahaan yang terbuka atau mudah dirusak publik.
+    ~Mencegah karyawan perusahaan vendor tersebut dari membicarakan produk klien mereka saat sedang makan di restoran umum luar fasilitas.
+    ~Memilih moda transportasi logistik udara yang lebih murah dan cepat untuk mendistribusikan perangkat server kepada setiap pusat data cabang.
+}
+
+Q92 "IT Governance Dashboard" untuk para eksekutif sebaiknya menyajikan informasi berupa: {
+    =Status risiko utama, tingkat insiden kritis bulan berjalan, tingkat kepatuhan regulasi, dan rasio ROI anggaran inisiatif keamanan utama.
+    ~Log aktivitas teknis jutaan baris kode sistem dari hari ke hari yang disusun menggunakan ukuran font terkecil demi menghemat pemakaian kertas.
+    ~Status pernikahan dan kondisi kesehatan mental keluarga staf pengembang keamanan sistem demi kelancaran proses pekerjaan jangka panjang di TI.
+    ~Kumpulan berita kriminal siber internasional populer harian yang diambil secara acak dari koran lokal untuk memberikan unsur ketakutan ekstrem.
+}
+
+Q93 "Non-Repudiation" (Nir-Penyangkalan) adalah konsep keamanan yang mendukung kepatuhan hukum karena ia memastikan bahwa: {
+    =Pengirim atau pembuat transaksi suatu data elektronik tidak dapat menyangkal bahwa ia telah melakukan aktivitas tersebut secara sah.
+    ~Penerima pesan bebas menghapus pesan tersebut setelah dibaca karena tidak ada pelacakan dari pengirim awal sistem.
+    ~Organisasi bebas untuk mengubah seluruh kebijakan privasi pelanggan kapan saja dan menolak komplain yang masuk tanpa dasar bukti apa pun.
+    ~Peretas dari pihak musuh dipaksa menyerah secara diplomatis sebelum mereka berhasil memasuki gerbang utama pusat keamanan data perusahaan.
+}
+
+Q94 Jika seorang CISO baru saja menemukan bahwa tidak ada satu pun departemen yang mau mengakui sebuah sistem server tua, masalah tata kelola yang sedang dihadapi adalah tentang lemahnya: {
+    =Kepemilikan Aset Sistem Informasi (IT Asset Ownership) dan pendelegasian tanggung jawab kontrol secara spesifik.
+    ~Koneksi Sinyal Internet Kabel (Broadband Connection Issues) di dalam ruang pusat penyimpanan lama tempat server tua berada.
+    ~Proses Audit Substantif Berkala (Regular Substantive Audit) yang difokuskan khusus kepada pelaporan data akuntansi pembukuan bulanan.
+    ~Kemampuan Berbicara di Depan Umum (Public Speaking Capability) para direktur untuk membicarakan perihal perangkat tua di rapat penting.
+}
+
+Q95 Dalam pengembangan dan pengelolaan Kebijakan Keselamatan Siber (Cybersecurity Policies), apa tujuan langkah "Policy Exception Process" (Proses Pengecualian Kebijakan)? {
+    =Menyediakan cara resmi dan terekam ketika sebuah prosedur kontrol tidak bisa dipenuhi, agar risikonya dikelola melalui kontrol kompensasi yang diizinkan.
+    ~Menggugurkan kekuatan seluruh undang-undang dan aturan keamanan sistem setiap kali direktur jenderal mendadak tidak ingin mengingat kata sandinya sendiri.
+    ~Mewajibkan komite untuk mencari pengecualian celah hukum sesering mungkin agar organisasi tersebut tidak pernah dikenakan kewajiban membayar denda sepeser pun.
+    ~Mempercepat sistem pengabaian peringatan keamanan harian di jaringan agar komputer manajer proyek tetap berjalan lancar saat mereka melanggar izin unduh aplikasi luar.
+}
+
+Q96 Ketika sebuah perusahaan menetapkan arsitektur "Zero Trust", prinsip dasar tata kelolanya mengubah pola pikir organisasi dari berfokus pada pertahanan perimeter kuat (Perimeter Defense) menjadi berfokus pada: {
+    =Verifikasi keamanan data tingkat lanjut dan otentikasi identitas berlapis yang tanpa henti pada setiap titik masuk dan di semua lalu lintas transaksi jaringan (Trust Nothing, Verify Everything).
+    ~Penghapusan seluruh tembok penghalang keamanan jaringan ke dunia luar sehingga semua peretas bisa mengakses basis data secara cuma-cuma asalkan mendaftar resmi (Trust Everything, Zero Effort).
+    ~Pembelian sistem router termahal yang dipasang di bagian luar gedung yang secara fisik mengunci komputer semua pengguna ketika mereka mulai salah mengetikkan kata sandi.
+    ~Penciptaan tim intelijen keamanan dalam perusahaan yang dilarang penuh berhubungan (berkomunikasi nol) dengan setiap anggota keluarga masing-masing sepanjang tahun kerja keras siber.
+}
+
+Q97 Kebijakan tata kelola mana yang akan dengan tegas menindak insiden berbagi kartu sandi atau kata sandi antara karyawan agar operasional kerja tetap cepat meskipun ada rekan yang libur? {
+    =Kebijakan Kredensial Pribadi atau Akun Tidak Terbagi (Prohibition of Shared Accounts / Credential Sharing Policy).
+    ~Kebijakan Penyesuaian Ruang Rapat Liburan Karyawan Operasional Bersama (Operational Leave Office Adjustment Room Regulation).
+    ~Kebijakan Tanggap Darurat Perlindungan Kekayaan Alam Sekitar (Emergency Response Natural Wealth Protection Strategy Guidelines).
+    ~Kebijakan Manajemen Efisiensi Pengetikan Data Cepat Staf Resepsionis (Data Typing Efficiency Protocol for Receptionist Staff Operation).
+}
+
+Q98 Proses Audit TI dan Tata Kelola TI sering merujuk pada standar "ITIL" yang memfokuskan prinsip-prinsip utamanya ke arah: {
+    =Penyelarasan kuat antara Manajemen Layanan TI (IT Service Management) berkelanjutan dengan kebutuhan bisnis pelanggan guna menjamin kepuasan penyampaian nilai strategis sistem informasi.
+    ~Pemasaran perangkat piranti lunak antivirus model berlangganan global dengan menjanjikan hadiah perangkat elektronik mahal bagi para manajer TI terbaik di tahun acara tersebut berlangsung di Eropa.
+    ~Penataan standar panjang kabel minimum jaringan ethernet di dalam kantor pusat lantai empat dan peraturan pemasangan stop kontak AC untuk kelancaran arus daya listrik pada mesin penyejuk udara besar.
+    ~Perancangan standar model perangkat seluler spesifik mana yang hanya boleh diakses pengguna saat perusahaan sedang tidak melakukan tes percobaan beban kecepatan koneksi siber peretas otomatis dunia.
+}
+
+Q99 Kapan sebuah organisasi biasanya memutuskan perlu untuk menunjuk "Data Privacy Officer" secara resmi di dalam struktur tata kelola eksekutif keamanan dan hukum korporasinya? {
+    =Pada saat ruang lingkup bisnis global operasi korporasi tersebut terikat oleh pengawasan ketat peraturan proteksi data publik atau melakukan pemrosesan data konsumen skala masif yang sensitif.
+    ~Saat jumlah komputer layar lebar di kantor bertambah banyak melebihi kuota pembelian maksimum inventaris triwulanan yang membuat pihak penyedia jasa pengantaran barang kebingungan mencari rak.
+    ~Segera setelah manajer komunikasi utama perusahaan mencalonkan diri pada suatu jabatan badan publik pemerintahan lokal daerah kota tanpa mempertimbangkan konsekuensi waktu kegiatan promosi kampanyenya.
+    ~Apabila departemen pusat informasi pelanggan lupa membayar denda parkir gedung sehingga harus menghadapi teguran komite pengawasan parkiran kendaraan bulanan bersama direktur gedung secara sepihak di awal rapat.
+}
+
+Q100 Pada tahap tertinggi penilaian model kedewasaan keamanan organisasi (Security Capability Maturity Model - CMMI Level 5), proses tata kelola keamanan TI memiliki karakteristik kuat yakni: {
+    =Telah menjadi rutinitas bisnis yang dioptimalkan dengan cermat, berjalan secara proaktif, mengandalkan pemantauan berbasis otomatisasi presisi, dan terus menerus dievaluasi untuk peningkatan tiada henti di masa depan yang gemilang.
+    ~Hanya mengandalkan usaha reaksi fisik keahlian para pahlawan individu keamanan tunggal yang jenius bekerja siang malam melawan serangan setiap kalinya, tanpa pedoman prosedur manajemen resmi atau standar baku dari pusat operasional.
+    ~Baru dalam tahap penyusunan manual standar pengoperasian kertas kerja sederhana yang ditulis staf magang departemen dan sesekali diaplikasikan manakala ada waktu jeda senggang karena tidak sibuk memikirkan perihal lain perusahaannya.
+    ~Menetapkan budaya pengabaian insiden keamanan yang disengaja karena dirasa biaya keamanan tidak relevan untuk dikelola secara spesifik dibandingkan investasi kegiatan pesta liburan perusahaan setiap tiga bulan berturut di hotel mewah di luar negeri terkemuka dunia siber.
+}

@@ -1,0 +1,703 @@
+// ==========================================================
+// CISA DOMAIN 1: Information System Auditing Process (Set Baru: 1-100)
+// ==========================================================
+
+Q1 Siapa yang memiliki kewenangan akhir untuk menyetujui dan mengesahkan piagam audit (audit charter)? {
+    =Komite Audit atau Dewan Direksi.
+    ~Chief Executive Officer (CEO).
+    ~Chief Information Officer (CIO).
+    ~Kepala Departemen Sumber Daya Manusia.
+}
+
+Q2 Seberapa sering piagam audit (audit charter) idealnya harus ditinjau dan diperbarui? {
+    =Secara berkala atau ketika ada perubahan signifikan dalam struktur organisasi.
+    ~Setiap bulan pada saat rapat komite audit.
+    ~Hanya ketika auditor internal baru direkrut.
+    ~Tidak perlu ditinjau jika organisasi tidak mengalami kebangkrutan.
+}
+
+Q3 Berdasarkan standar etika ISACA, jika auditor menemukan kontrol yang lemah pada sistem yang dioperasikan oleh teman dekatnya, auditor harus: {
+    =Melaporkan temuan tersebut secara objektif sesuai fakta yang ada.
+    ~Memberikan waktu kepada temannya untuk memperbaiki sebelum dilaporkan.
+    ~Mengabaikan temuan tersebut karena dapat merusak hubungan pribadi.
+    ~Memalsukan bukti agar temannya tidak mendapatkan sanksi dari manajemen.
+}
+
+Q4 Manakah situasi yang paling dapat mengganggu objektivitas seorang auditor internal SI? {
+    =Auditor tersebut mendesain dan mengimplementasikan sistem yang sedang diaudit.
+    ~Auditor tersebut pernah bekerja di perusahaan pesaing lima tahun yang lalu.
+    ~Auditor tersebut memiliki sertifikasi profesional selain CISA.
+    ~Auditor tersebut melapor langsung kepada Komite Audit independen.
+}
+
+Q5 "Due Professional Care" mengharuskan seorang auditor SI untuk: {
+    =Melakukan pekerjaan dengan tingkat keterampilan dan ketekunan yang wajar.
+    ~Menjamin 100% bahwa tidak ada kecurangan yang terjadi di perusahaan.
+    ~Mengenakan pakaian formal setiap kali melakukan wawancara lapangan.
+    ~Melakukan audit secepat mungkin untuk menghemat anggaran perusahaan.
+}
+
+Q6 Sebelum menggunakan layanan pihak ketiga untuk aplikasi kritis, apa yang harus dipastikan oleh auditor SI dalam kontrak? {
+    =Adanya klausul "Right to Audit" (hak untuk mengaudit) pihak ketiga tersebut.
+    ~Pihak ketiga tersebut menggunakan merek perangkat keras yang sama dengan perusahaan.
+    ~Kontrak tersebut memiliki nilai finansial yang sangat murah.
+    ~Karyawan pihak ketiga harus bekerja secara fisik di dalam kantor perusahaan.
+}
+
+Q7 Perbedaan utama antara "Risk Appetite" dan "Risk Tolerance" adalah: {
+    =Risk Appetite adalah tingkat risiko yang diinginkan, Risk Tolerance adalah deviasi yang dapat diterima dari tingkat tersebut.
+    ~Risk Appetite ditentukan oleh auditor, Risk Tolerance ditentukan oleh dewan direksi.
+    ~Risk Appetite berlaku untuk risiko finansial, Risk Tolerance untuk risiko TI.
+    ~Tidak ada perbedaan; keduanya adalah istilah yang sama dalam audit.
+}
+
+Q8 Risiko bahwa suatu kesalahan material akan terjadi dalam proses bisnis, dengan asumsi tidak ada kontrol sama sekali, disebut: {
+    =Inherent Risk.
+    ~Control Risk.
+    ~Detection Risk.
+    ~Residual Risk.
+}
+
+Q9 Jika tingkat "Inherent Risk" dan "Control Risk" dinilai tinggi, apa yang harus dilakukan auditor terhadap "Detection Risk"? {
+    =Menurunkannya dengan cara memperluas pengujian substantif.
+    ~Meningkatkannya agar selaras dengan risiko lainnya.
+    ~Mengabaikannya karena tidak relevan dengan proses audit lapangan.
+    ~Menghapusnya dengan cara mengeluarkan opini tidak wajar.
+}
+
+Q10 Langkah pertama yang paling kritis dalam menyusun rencana audit tahunan (annual audit plan) adalah: {
+    =Memahami tujuan strategis dan arah bisnis organisasi.
+    ~Menentukan tanggal liburan bagi seluruh anggota tim audit.
+    ~Membeli perangkat lunak audit terbaru yang ada di pasaran.
+    ~Mewawancarai semua staf operasional di tingkat paling bawah.
+}
+
+Q11 Manakah yang bukan merupakan bagian dari "Audit Universe"? {
+    =Daftar harga saham kompetitor di pasar modal.
+    ~Daftar seluruh sistem dan aplikasi yang digunakan organisasi.
+    ~Daftar unit bisnis dan departemen fungsional perusahaan.
+    ~Daftar lokasi fisik kantor dan pusat data organisasi.
+}
+
+Q12 "Materiality" dalam audit SI tidak hanya dinilai dari sisi finansial, tetapi juga dari sisi: {
+    =Dampak operasional, reputasi, dan kepatuhan hukum.
+    ~Jumlah halaman dalam laporan audit yang dihasilkan.
+    ~Berat perangkat keras server yang sedang diperiksa.
+    ~Tingkat kesulitan bahasa pemrograman yang digunakan.
+}
+
+Q13 Saat melakukan penilaian risiko TI, auditor menemukan ancaman baru yang belum ada mitigasinya. Tindakan terbaik manajemen adalah: {
+    =Menilai dampak dan probabilitas ancaman tersebut untuk menentukan respons.
+    ~Segera menutup seluruh operasional bisnis agar aman.
+    ~Menyembunyikan ancaman tersebut agar pemegang saham tidak panik.
+    ~Mengalihkan seluruh anggaran TI untuk membeli asuransi siber.
+}
+
+Q14 Kontrol yang dirancang untuk memperbaiki kesalahan yang telah terdeteksi disebut: {
+    =Corrective Control.
+    ~Preventive Control.
+    ~Detective Control.
+    ~Deterrent Control.
+}
+
+Q15 Manakah yang merupakan contoh nyata dari "Preventive Control" logis? {
+    =Sistem yang memaksa pengguna mengubah kata sandi setiap 60 hari.
+    ~Log sistem yang mencatat setiap upaya login yang gagal.
+    ~Laporan pengecualian transaksi harian yang dikirim ke manajer.
+    ~Prosedur pemulihan data dari kaset cadangan (backup).
+}
+
+Q16 Apa kelemahan utama dari "Detective Controls"? {
+    =Hanya dapat mengidentifikasi masalah setelah kerugian atau kesalahan terjadi.
+    ~Sangat mahal untuk diimplementasikan dibandingkan kontrol lainnya.
+    ~Hanya dapat diterapkan pada sistem operasi yang sudah kuno.
+    ~Membutuhkan otorisasi langsung dari dewan direksi untuk bekerja.
+}
+
+Q17 Bukti audit dianggap "Kompeten" (Competent) jika bukti tersebut: {
+    =Relevan, andal, dan dapat dipercaya kebenarannya.
+    ~Tebal dan mencakup banyak halaman kertas fisik.
+    ~Didapatkan secara diam-diam tanpa sepengetahuan auditee.
+    ~Hanya berasal dari representasi lisan manajemen senior.
+}
+
+Q18 Manakah sumber bukti audit yang memiliki tingkat keandalan (reliability) paling tinggi? {
+    =Konfirmasi tertulis dari pihak ketiga yang independen.
+    ~Fotokopi laporan yang diberikan oleh staf departemen yang diaudit.
+    ~Catatan tidak resmi yang ditulis tangan oleh manajer proyek.
+    ~Kabar burung atau rumor yang beredar di antara karyawan.
+}
+
+Q19 Jika auditor tidak dapat memperoleh bukti yang cukup karena manajemen menolak memberikan akses, auditor harus: {
+    =Mengomunikasikan pembatasan ruang lingkup ini kepada Komite Audit.
+    ~Menyelinap masuk ke ruang server di malam hari untuk mencari bukti.
+    ~Memalsukan bukti agar laporan audit dapat segera diselesaikan.
+    ~Tetap memberikan opini wajar tanpa pengecualian agar klien senang.
+}
+
+Q20 "Compliance Testing" dilakukan oleh auditor untuk menentukan: {
+    =Apakah kontrol beroperasi sesuai dengan yang dirancang dan prosedur diikuti.
+    ~Apakah nilai uang dalam laporan keuangan sudah benar secara matematis.
+    ~Apakah sistem dapat menangani ribuan transaksi per detik tanpa crash.
+    ~Apakah warna antarmuka aplikasi sudah sesuai dengan pedoman merek.
+}
+
+Q21 Manakah yang merupakan fokus utama dari "Substantive Testing"? {
+    =Integritas dan keakuratan dari setiap transaksi atau data.
+    ~Kepatuhan staf terhadap jam masuk dan pulang kantor.
+    ~Kecepatan koneksi internet di ruang kerja direktur.
+    ~Merek perangkat lunak antivirus yang digunakan organisasi.
+}
+
+Q22 Jika hasil "Compliance Testing" menunjukkan bahwa kontrol internal sangat kuat, auditor kemungkinan akan: {
+    =Mengurangi ruang lingkup dan tingkat detail dari "Substantive Testing".
+    ~Menggandakan jumlah sampel dalam "Substantive Testing".
+    ~Membatalkan seluruh audit dan pulang ke rumah lebih awal.
+    ~Menyatakan bahwa audit tersebut telah gagal dan tidak valid.
+}
+
+Q23 Metode "Attribute Sampling" paling cocok digunakan untuk: {
+    =Pengujian kepatuhan (Compliance Testing).
+    ~Pengujian substantif (Substantive Testing).
+    ~Pengujian beban (Stress Testing).
+    ~Pengujian penetrasi keamanan (Penetration Testing).
+}
+
+Q24 Dalam sampling audit, "Confidence Level" (Tingkat Keyakinan) berbanding lurus dengan: {
+    =Ukuran sampel; semakin tinggi tingkat keyakinan yang diinginkan, semakin besar ukuran sampel.
+    ~Risiko audit; semakin tinggi tingkat keyakinan, semakin tinggi risiko audit.
+    ~Jumlah auditor; semakin tinggi tingkat keyakinan, semakin banyak auditor yang dibutuhkan.
+    ~Waktu istirahat; semakin tinggi tingkat keyakinan, semakin lama auditor beristirahat.
+}
+
+Q25 Apa risiko yang diterima auditor jika menggunakan metode "Non-statistical Sampling"? {
+    =Auditor tidak dapat mengukur risiko sampling secara kuantitatif (matematis).
+    ~Sampel yang dipilih pasti akan selalu salah dan menyesatkan.
+    ~Audit tersebut akan langsung ditolak oleh lembaga pengawas internasional.
+    ~Sistem informasi yang diaudit akan mengalami kerusakan data permanen.
+}
+
+Q26 "Stop-or-Go Sampling" digunakan untuk mencegah: {
+    =Pengambilan sampel yang berlebihan ketika tingkat kesalahan populasi sebenarnya sangat rendah.
+    ~Auditor berhenti bekerja sebelum jadwal yang telah ditentukan.
+    ~Sistem aplikasi berhenti beroperasi saat sedang diaudit.
+    ~Manajemen menghentikan pendanaan untuk departemen audit internal.
+}
+
+Q27 Penggunaan "Generalized Audit Software" (GAS) memungkinkan auditor untuk: {
+    =Membaca, mengekstrak, dan menganalisis populasi data yang besar secara mandiri.
+    ~Menulis ulang kode program pada sistem produksi milik organisasi.
+    ~Melakukan pemadaman listrik di ruang server untuk menguji ketahanan.
+    ~Memaksa auditee untuk menyetujui semua temuan tanpa bantahan.
+}
+
+Q28 Saat menjalankan skrip CAATs untuk mengekstrak data dari basis data produksi, risiko terbesar adalah: {
+    =Penurunan kinerja sistem yang dapat mengganggu operasi bisnis normal.
+    ~Auditor akan mengetahui berapa gaji dari direktur utama perusahaan.
+    ~Skrip tersebut akan otomatis menghapus semua log firewall.
+    ~Komputer auditor akan meledak karena kelebihan beban data.
+}
+
+Q29 Apa keuntungan utama dari "Continuous Auditing"? {
+    =Kemampuan untuk mendeteksi anomali atau pengecualian secara real-time atau mendekati real-time.
+    ~Auditor tidak perlu lagi memiliki pengetahuan tentang teknologi informasi.
+    ~Auditor dapat bekerja 24 jam sehari tanpa perlu tidur sama sekali.
+    ~Menjamin bahwa perusahaan tidak akan pernah mengalami kerugian finansial.
+}
+
+Q30 Perbedaan mendasar antara "Continuous Auditing" dan "Continuous Monitoring" adalah: {
+    =Auditing dilakukan oleh fungsi audit independen, Monitoring dilakukan oleh manajemen operasional.
+    ~Auditing fokus pada perangkat keras, Monitoring fokus pada perangkat lunak.
+    ~Auditing dilakukan setiap hari, Monitoring dilakukan hanya setahun sekali.
+    ~Tidak ada perbedaan; keduanya adalah tugas dan tanggung jawab auditor.
+}
+
+Q31 Alat CAATs "Integrated Test Facility" (ITF) melibatkan: {
+    =Memasukkan entitas palsu ke dalam sistem produksi untuk memproses data uji bersama data nyata.
+    ~Menjalankan program audit di komputer terpisah yang tidak terhubung ke jaringan.
+    ~Mengumpulkan seluruh staf TI ke dalam satu ruangan untuk wawancara terpadu.
+    ~Menyalin seluruh pusat data ke lokasi cadangan untuk diuji secara fisik.
+}
+
+Q32 "Embedded Audit Modules" (EAM) berguna untuk: {
+    =Mengidentifikasi transaksi spesifik yang memenuhi kriteria auditor langsung di dalam aplikasi.
+    ~Mengenkripsi data karyawan agar tidak bisa dilihat oleh auditor internal.
+    ~Mencegah pengguna luar negeri untuk mengakses situs web perusahaan.
+    ~Membersihkan sistem dari virus secara otomatis setiap akhir bulan.
+}
+
+Q33 Apa tujuan utama dari fase pengumpulan bukti dalam proses audit? {
+    =Mendapatkan dasar faktual yang cukup untuk mendukung kesimpulan audit.
+    ~Mencari-cari kesalahan personal karyawan untuk dilaporkan ke SDM.
+    ~Memenuhi kuota laporan minimum yang diwajibkan oleh komite audit.
+    ~Menambah jumlah jam kerja agar dapat ditagihkan (billable) ke klien.
+}
+
+Q34 Selama wawancara audit, auditee memberikan jawaban yang bertentangan dengan prosedur tertulis. Tindakan auditor adalah: {
+    =Mendokumentasikan perbedaan tersebut dan mengumpulkan bukti tambahan (corroboration).
+    ~Segera menyimpulkan bahwa auditee sedang berbohong dan melakukan kecurangan.
+    ~Mengabaikan prosedur tertulis dan mempercayai jawaban wawancara sepenuhnya.
+    ~Meminta auditee untuk merobek prosedur tertulis yang lama di depan auditor.
+}
+
+Q35 "Kertas Kerja" (Working Papers) audit adalah milik: {
+    =Organisasi audit (departemen audit atau firma audit eksternal).
+    ~Departemen yang diaudit (auditee).
+    ~Pemerintah atau lembaga penegak hukum setempat.
+    ~Secara pribadi milik auditor yang menulisnya.
+}
+
+Q36 Fungsi utama dari "Audit Report" adalah: {
+    =Mengomunikasikan hasil audit, risiko, dan rekomendasi kepada manajemen.
+    ~Memberikan instruksi teknis langkah demi langkah untuk memperbaiki server.
+    ~Mempublikasikan kelemahan keamanan perusahaan di internet agar viral.
+    ~Sebagai syarat untuk mencairkan anggaran departemen TI tahun depan.
+}
+
+Q37 Dalam laporan audit, setiap temuan (finding) yang signifikan harus dilengkapi dengan: {
+    =Rekomendasi yang dapat ditindaklanjuti untuk mengurangi risiko.
+    ~Daftar nama karyawan yang harus dipecat oleh manajemen perusahaan.
+    ~Bukti fisik asli (seperti hard disk) yang dilampirkan pada halaman belakang.
+    ~Tanda tangan persetujuan dari dewan direksi di atas materai.
+}
+
+Q38 Pertemuan penutup (Exit Meeting) dengan manajemen auditee harus dilakukan: {
+    =Sebelum laporan audit final diterbitkan.
+    ~Satu tahun setelah laporan audit final diterbitkan.
+    ~Hanya jika auditor tidak menemukan kesalahan sama sekali.
+    ~Hanya jika auditee meminta pertemuan tersebut secara tertulis.
+}
+
+Q39 Apa tujuan dari presentasi temuan awal selama "Exit Meeting"? {
+    =Memastikan akurasi fakta dan mendapatkan tanggapan atau rencana aksi manajemen.
+    ~Mempermalukan manajer auditee di depan seluruh staf operasionalnya.
+    ~Meminta auditee untuk mengubah laporan audit sesuai keinginan mereka.
+    ~Membahas besaran biaya tagihan yang harus dibayar oleh klien.
+}
+
+Q40 "Management Response" dalam laporan audit harus menunjukkan: {
+    =Persetujuan terhadap temuan dan rencana aksi perbaikan beserta batas waktunya.
+    ~Alasan mengapa auditor salah dan mengapa temuan tersebut harus dihapus.
+    ~Permintaan maaf publik kepada seluruh pelanggan perusahaan di surat kabar.
+    ~Permintaan untuk menambah anggaran operasional departemen TI secara drastis.
+}
+
+Q41 Auditor SI menemukan risiko kritis yang manajemen putuskan untuk "Diterima" (Risk Acceptance). Tindakan auditor adalah: {
+    =Memastikan keputusan tersebut didokumentasikan dan disetujui oleh level manajemen yang tepat (sesuai risk appetite).
+    ~Menolak keputusan manajemen dan memperbaiki sistem secara sepihak.
+    ~Melaporkan manajemen ke polisi karena membiarkan risiko kritis terjadi.
+    ~Mengundurkan diri dari perusahaan keesokan harinya sebagai bentuk protes.
+}
+
+Q42 Proses "Audit Follow-up" dilakukan terutama untuk: {
+    =Memverifikasi bahwa manajemen telah menerapkan tindakan perbaikan yang disepakati secara efektif.
+    ~Mencari kesalahan baru yang dilakukan oleh auditee untuk dibuatkan laporan lagi.
+    ~Menambah jam kerja auditor agar terlihat lebih sibuk pada akhir tahun.
+    ~Menghukum auditee jika mereka terlambat menyelesaikan perbaikan satu hari saja.
+}
+
+Q43 Apa peran auditor dalam "Control Self-Assessment" (CSA)? {
+    =Sebagai fasilitator dan penasihat, sementara pemilik bisnis menilai risiko mereka sendiri.
+    ~Sebagai pembuat keputusan tunggal yang menentukan apakah kontrol efektif atau tidak.
+    ~Sebagai operator yang menjalankan aktivitas bisnis sehari-hari di departemen tersebut.
+    ~Sebagai peretas yang mencoba menembus kontrol yang dibuat oleh pemilik bisnis.
+}
+
+Q44 Manfaat utama dari pelaksanaan CSA di dalam organisasi adalah: {
+    =Meningkatkan kesadaran kontrol (control awareness) di antara staf lini operasional.
+    ~Sepenuhnya menghilangkan kebutuhan akan fungsi audit internal dan eksternal.
+    ~Memastikan bahwa tidak akan pernah ada kerugian finansial di masa depan.
+    ~Mengurangi gaji karyawan karena mereka sekarang harus melakukan audit sendiri.
+}
+
+Q45 Kelemahan potensial dari CSA adalah: {
+    =Hasilnya bisa menjadi subjektif karena dinilai oleh pemilik proses itu sendiri.
+    ~Terlalu objektif sehingga sulit dipahami oleh manajemen senior perusahaan.
+    ~Membutuhkan biaya miliaran rupiah untuk membeli perangkat lunak CSA.
+    ~Hanya dapat diterapkan pada perusahaan yang bergerak di bidang perbankan.
+}
+
+Q46 Saat auditor meninjau dokumen "Standard Operating Procedure" (SOP), tujuan utamanya adalah: {
+    =Memahami bagaimana proses seharusnya berjalan sesuai dengan persetujuan manajemen.
+    ~Mengevaluasi kualitas tata bahasa dan ejaan yang digunakan dalam dokumen tersebut.
+    ~Menghafal seluruh isi SOP agar bisa digunakan saat ujian sertifikasi profesional.
+    ~Mencari nama-nama karyawan yang menyusun dokumen untuk diajak wawancara.
+}
+
+Q47 Jika kontrol internal yang dirancang sangat baik tetapi tidak diimplementasikan secara konsisten, maka: {
+    =Risiko kontrol (control risk) tetap tinggi terlepas dari desain yang baik.
+    ~Auditor harus memberikan opini wajar tanpa pengecualian.
+    ~Sistem akan secara otomatis menutupi ketidakkonsistenan tersebut.
+    ~Inherent risk dari proses tersebut akan otomatis menurun.
+}
+
+Q48 Manakah yang paling menggambarkan konsep "Pemisahan Tugas" (Segregation of Duties)? {
+    =Fungsi otorisasi, pencatatan, dan penyimpanan (custody) harus dilakukan oleh orang yang berbeda.
+    ~Semua karyawan harus dipisahkan ke dalam ruang kerja yang berbeda agar tidak mengobrol.
+    ~Tugas-tugas yang sulit harus dipisahkan dari tugas-tugas yang mudah.
+    ~Setiap komputer harus memiliki ruang partisi fisik yang memisahkan dari komputer lain.
+}
+
+Q49 Auditor menemukan bahwa pemisahan tugas (SoD) tidak mungkin dilakukan karena jumlah staf yang sedikit. Rekomendasi terbaik adalah: {
+    =Menerapkan kontrol kompensasi (compensating controls) seperti peninjauan log tambahan.
+    ~Menutup perusahaan karena pelanggaran kontrol internal yang sangat berat.
+    ~Merekrut 10 orang staf baru pada hari itu juga untuk membagi tugas tersebut.
+    ~Membiarkan situasi tersebut tanpa mitigasi karena itu adalah masalah yang umum.
+}
+
+Q50 Apa keuntungan menggunakan "Statistical Sampling" untuk memproyeksikan tingkat kesalahan populasi? {
+    =Auditor dapat menyatakan tingkat kesalahan dengan probabilitas matematis yang terukur.
+    ~Auditor tidak perlu memeriksa satu sampel pun dari populasi data tersebut.
+    ~Manajemen akan langsung setuju tanpa membaca isi dari temuan tersebut.
+    ~Proyeksi tersebut akan selalu memiliki tingkat akurasi sebesar 100 persen.
+}
+
+Q51 "Audit Program" adalah dokumen perencanaan terperinci yang menguraikan: {
+    =Prosedur spesifik dan langkah-langkah pengujian yang akan dilakukan selama audit.
+    ~Kode sumber dari perangkat lunak yang digunakan oleh auditee sehari-hari.
+    ~Daftar belanja perangkat keras untuk departemen TI tahun depan.
+    ~Rencana pemasaran strategis organisasi untuk lima tahun ke depan.
+}
+
+Q52 Dalam kerangka kerja ITAF (IT Assurance Framework), pedoman (guidelines) berfungsi untuk: {
+    =Memberikan panduan tentang cara menerapkan standar audit dalam praktiknya.
+    ~Mengikat auditor secara hukum dan jika dilanggar akan dipenjara.
+    ~Menggantikan sepenuhnya kebutuhan akan pertimbangan profesional auditor.
+    ~Menyediakan daftar perusahaan yang boleh diaudit oleh anggota ISACA.
+}
+
+Q53 Evaluasi atas "Keandalan Bukti" (Reliability of Evidence) menyatakan bahwa bukti yang dihasilkan oleh sistem lebih andal jika: {
+    =Kontrol aplikasi dan kontrol umum TI yang menaungi sistem tersebut kuat.
+    ~Sistem tersebut menggunakan layar monitor yang berukuran sangat besar.
+    ~Sistem tersebut baru saja dibeli dari vendor ternama bulan lalu.
+    ~Bukti tersebut dicetak pada kertas berwarna agar lebih mudah dibaca.
+}
+
+Q54 Jika auditor SI dibayar berdasarkan jumlah temuan yang dilaporkan, hal ini melanggar prinsip: {
+    =Independensi dan Objektivitas profesional.
+    ~Kerahasiaan data pelanggan.
+    ~Kompetensi teknis perangkat lunak.
+    ~Kepatuhan terhadap undang-undang perpajakan.
+}
+
+Q55 Kapan auditor SI diperbolehkan mengungkapkan informasi sensitif milik klien ke pihak luar? {
+    =Hanya jika diwajibkan oleh hukum atau ada izin tertulis dari manajemen yang sah.
+    ~Kapan saja selama informasi tersebut dapat menjadi bahan perbincangan menarik.
+    ~Jika auditor merasa informasi tersebut harus diketahui oleh kompetitor klien.
+    ~Jika masa kontrak audit dengan klien tersebut sudah berakhir secara resmi.
+}
+
+Q56 "Fraud Triangle" (Segitiga Kecurangan) menyatakan bahwa kecurangan biasanya terjadi karena adanya tiga faktor: {
+    =Tekanan (Pressure), Peluang (Opportunity), dan Rasionalisasi (Rationalization).
+    ~Uang (Money), Kekuasaan (Power), dan Kesombongan (Arrogance).
+    ~Kegagalan Sistem (System Failure), Bencana Alam (Natural Disaster), dan Hacker.
+    ~Kurangnya Gaji (Low Salary), Kurangnya Liburan (No Vacations), dan Stres Kerja.
+}
+
+Q57 Peran auditor SI terkait dengan kecurangan (fraud) adalah: {
+    =Mengevaluasi desain dan efektivitas kontrol untuk mencegah/mendeteksi kecurangan.
+    ~Menjadi penyelidik utama (investigator kriminal) yang memenjarakan pelaku.
+    ~Mengembalikan uang perusahaan yang dicuri menggunakan dana pribadi auditor.
+    ~Bertanggung jawab penuh secara hukum jika ada kecurangan yang terlewatkan.
+}
+
+Q58 Bukti berupa log yang menunjukkan siapa yang masuk ke ruang server adalah contoh dari: {
+    =Bukti Dokumenter (Documentary Evidence).
+    ~Bukti Lisan (Oral Evidence).
+    ~Bukti Representatif (Representative Evidence).
+    ~Bukti Astronomis (Astronomical Evidence).
+}
+
+Q59 Mengumpulkan bukti dengan cara melihat langsung seorang operator memproses transaksi disebut: {
+    =Observasi (Observation).
+    ~Konfirmasi (Confirmation).
+    ~Perhitungan Ulang (Recalculation).
+    ~Wawancara (Inquiry).
+}
+
+Q60 Kelemahan utama dari metode pengumpulan bukti melalui "Observasi" adalah: {
+    =Orang cenderung bertindak lebih baik atau sesuai aturan saat mereka tahu sedang diawasi.
+    ~Auditor dapat mengalami masalah penglihatan jika terlalu lama melakukan observasi.
+    ~Hanya dapat dilakukan pada malam hari ketika kantor sudah sepi.
+    ~Sangat bergantung pada kecepatan internet di lokasi audit lapangan.
+}
+
+Q61 "Discovery Sampling" paling sering digunakan ketika auditor menduga adanya: {
+    =Kecurangan (fraud) atau peristiwa sangat kritis meskipun jumlahnya sangat kecil.
+    ~Kesalahan pengetikan biasa pada alamat rumah pelanggan di basis data.
+    ~Perbedaan persepsi antara manajer dan staf operasional.
+    ~Keterlambatan pengiriman laporan bulanan karena masalah printer.
+}
+
+Q62 Dalam "Variable Sampling", jika auditor ingin memperkirakan total nilai dolar dari persediaan, metode ini tepat karena: {
+    =Fokus pada nilai kontinu (seperti rupiah/dolar) bukan pada kemunculan kejadian.
+    ~Hanya membutuhkan maksimal dua buah sampel dari seluruh populasi.
+    ~Metode ini kebal terhadap semua jenis virus komputer dan peretas.
+    ~Tidak memerlukan keterampilan statistik sama sekali untuk menghitungnya.
+}
+
+Q63 "Stratified Sampling" melibatkan pembagian populasi ke dalam sub-populasi (strata). Apa tujuannya? {
+    =Mengurangi varians sampel agar auditor dapat fokus pada item dengan nilai/risiko tinggi.
+    ~Meningkatkan ukuran sampel menjadi sebesar ukuran seluruh populasi asli.
+    ~Menghancurkan data yang tidak relevan dengan tujuan audit yang sedang berjalan.
+    ~Mengacak urutan data agar auditee tidak tahu apa yang sedang diperiksa.
+}
+
+Q64 "Data Analytics" dalam proses audit memungkinkan auditor untuk: {
+    =Menguji 100% dari populasi transaksi dibandingkan hanya mengandalkan sampel.
+    ~Menghapus semua kebutuhan akan wawancara dan observasi fisik di lapangan.
+    ~Mengurangi tingkat keamanan basis data klien agar mudah diakses secara bebas.
+    ~Menyerahkan penulisan laporan akhir sepenuhnya kepada mesin kecerdasan buatan.
+}
+
+Q65 Apa yang harus diverifikasi oleh auditor SEBELUM menggunakan data dari klien untuk analitik data? {
+    =Kelengkapan dan keakuratan data yang diekstraksi dari sumber aslinya.
+    ~Merek komputer yang digunakan klien untuk menyimpan data tersebut.
+    ~Warna latar belakang dari sistem perangkat lunak basis data klien.
+    ~Berapa banyak jumlah karyawan yang memasukkan data tersebut setiap hari.
+}
+
+Q66 "Continuous Monitoring" adalah tanggung jawab utama dari: {
+    =Manajemen operasional (First or Second line of defense).
+    ~Auditor internal (Third line of defense).
+    ~Auditor eksternal pemerintah.
+    ~Pemegang saham independen.
+}
+
+Q67 Apa keuntungan terbesar mendokumentasikan proses bisnis klien menggunakan Flowchart (diagram alur)? {
+    =Secara visual memetakan urutan proses dan menyoroti kelemahan kontrol atau redundansi.
+    ~Membantu manajer SDM untuk menentukan tingkat gaji yang tepat bagi setiap posisi.
+    ~Menyediakan materi presentasi yang menarik untuk perayaan ulang tahun perusahaan.
+    ~Mengurangi biaya lisensi perangkat lunak karena menggunakan alat menggambar gratis.
+}
+
+Q68 Manakah yang paling akurat mendeskripsikan "Audit Risk"? {
+    =Risiko bahwa auditor memberikan opini yang tidak tepat terhadap informasi yang salah material.
+    ~Risiko bahwa tim audit mengalami kecelakaan saat bepergian ke lokasi klien.
+    ~Risiko bahwa anggaran departemen audit tidak disetujui oleh dewan direksi.
+    ~Risiko bahwa perangkat lunak yang digunakan auditor terinfeksi malware berbahaya.
+}
+
+Q69 Tujuan utama dari "Quality Assurance and Improvement Program" (QAIP) di departemen audit internal adalah: {
+    =Memastikan kepatuhan terhadap standar audit profesional dan meningkatkan efisiensi proses audit.
+    ~Menilai kualitas dari kode program aplikasi yang dikembangkan oleh departemen TI klien.
+    ~Meningkatkan kesejahteraan sosial dari seluruh anggota keluarga staf audit internal.
+    ~Memeriksa kebersihan dan kerapian lingkungan kerja di seluruh gedung organisasi.
+}
+
+Q70 Kertas kerja (Working Papers) harus memadai sehingga: {
+    =Auditor lain yang independen dapat memahami pengujian yang dilakukan dan mencapai kesimpulan yang sama.
+    ~Dokumen tersebut bisa diterbitkan sebagai buku panduan komersial untuk masyarakat umum.
+    ~Manajemen dapat menggunakannya sebagai alasan hukum untuk memberhentikan karyawan mereka.
+    ~Auditee dapat membacanya sebagai novel fiksi yang menarik di waktu luang mereka.
+}
+
+Q71 Saat menggunakan alat audit otomatis, apa kepedulian utama auditor terkait "Data Privacy"? {
+    =Memastikan data sensitif (seperti PII) dianonimkan atau dilindungi dengan aman selama analisis.
+    ~Mendapatkan hak cipta atas seluruh data yang diekstraksi untuk keuntungan pribadi auditor.
+    ~Memastikan data tersebut disebar ke publik agar transparansi perusahaan meningkat tajam.
+    ~Menjual data tersebut ke pihak ketiga untuk menutupi biaya pelaksanaan penugasan audit.
+}
+
+Q72 Tahap "Reporting" dalam proses audit harus objektif. Ini berarti: {
+    =Temuan harus didukung oleh bukti faktual, bukan opini pribadi atau sentimen emosional.
+    ~Laporan harus selalu menyalahkan satu individu spesifik atas setiap kesalahan yang ditemukan.
+    ~Laporan harus ditulis dalam bahasa pemrograman komputer agar terlihat profesional dan rumit.
+    ~Auditor tidak boleh memberikan rekomendasi sama sekali agar tidak terlihat mencampuri urusan.
+}
+
+Q73 Apa yang harus dilakukan jika ada perbedaan pendapat antara auditor dan auditee mengenai suatu temuan dalam draft laporan? {
+    =Perbedaan tersebut harus didiskusikan secara terbuka dan didokumentasikan dalam laporan jika tidak terselesaikan.
+    ~Auditor harus mengalah dan menghapus temuan tersebut agar hubungan baik tetap terjaga tanpa batas.
+    ~Auditee harus dipaksa untuk setuju dengan memberikan ancaman pelaporan ke pihak kepolisian lokal.
+    ~Laporan audit harus dibatalkan sepenuhnya dan proses audit diulangi dari awal tahun depan.
+}
+
+Q74 Manakah yang merupakan prinsip utama dari kerangka kerja COSO terkait lingkungan kontrol internal? {
+    =Organisasi menunjukkan komitmen terhadap integritas dan nilai-nilai etika (Tone at the Top).
+    ~Organisasi memastikan semua komputer menggunakan sistem operasi versi terbaru secara global.
+    ~Organisasi mempekerjakan karyawan dengan biaya serendah mungkin untuk menghemat anggaran.
+    ~Organisasi menolak kehadiran auditor eksternal untuk menjaga kerahasiaan informasi rahasia.
+}
+
+Q75 Kontrol yang melibatkan dua orang untuk menyetujui transaksi bernilai besar disebut: {
+    =Pemisahan Tugas (Segregation of Duties) / Kontrol Ganda (Dual Control).
+    ~Penyederhanaan Proses (Process Simplification).
+    ~Pengujian Otomatis (Automated Testing).
+    ~Analisis Berorientasi Objek (Object-Oriented Analysis).
+}
+
+Q76 Dalam menilai efektivitas firewall organisasi, pengujian apa yang paling relevan dilakukan oleh auditor SI? {
+    =Meninjau set aturan (ruleset) firewall dan log lalu lintas jaringan yang ditolak/diterima.
+    ~Memeriksa apakah casing perangkat keras firewall bebas dari debu dan kotoran menempel.
+    ~Mewawancarai petugas resepsionis di lobi gedung tentang prosedur tamu yang masuk.
+    ~Menghitung biaya penyusutan aset perangkat keras firewall pada buku besar keuangan.
+}
+
+Q77 Apa fungsi dari teknik "Parallel Simulation"? {
+    =Auditor menggunakan perangkat lunaknya sendiri untuk memproses data auditee dan membandingkan hasilnya.
+    ~Auditor bekerja di meja yang bersebelahan dengan auditee untuk melihat apa yang mereka kerjakan.
+    ~Auditor membuat versi dunia maya dari perusahaan untuk bermain permainan simulasi bisnis.
+    ~Auditor menggunakan dua buah layar monitor untuk menulis laporan secara lebih cepat dan akurat.
+}
+
+Q78 Apa risiko terbesar jika ruang lingkup audit (audit scope) tidak didefinisikan dengan jelas di awal penugasan? {
+    =Audit dapat meluas tanpa arah yang jelas (scope creep) atau gagal menguji area berisiko tinggi.
+    ~Auditee akan mengetahui persis apa yang akan ditanyakan dan menyiapkan jawaban palsu sebelumnya.
+    ~Auditor akan bekerja terlalu cepat dan menyelesaikan laporan jauh sebelum tenggat waktu resmi.
+    ~Komite audit akan memberikan pujian karena auditor memeriksa terlalu banyak hal yang tidak perlu.
+}
+
+Q79 "Integrated Auditing" menghubungkan dua disiplin audit. Apa tujuan utamanya? {
+    =Menyelaraskan audit TI dan audit keuangan/operasional untuk memberikan pandangan risiko yang holistik.
+    ~Menggabungkan departemen audit internal perusahaan dengan firma konsultan eksternal yang dibayar.
+    ~Menggabungkan seluruh sistem komputer di perusahaan menjadi satu server besar untuk mempermudah audit.
+    ~Memastikan bahwa laporan audit selalu selesai tepat waktu dengan menghilangkan pengujian teknis.
+}
+
+Q80 Seorang manajer TI menolak untuk menerapkan rekomendasi audit terkait keamanan dengan alasan biaya terlalu tinggi. Apa konsep yang mendasari keputusannya? {
+    =Cost-Benefit Analysis dan penerimaan risiko (Risk Acceptance) oleh manajemen.
+    ~Ketidaktahuan manajer tersebut terhadap perkembangan teknologi informasi terbaru.
+    ~Kebencian pribadi manajer tersebut terhadap tim auditor internal perusahaan.
+    ~Ketidakpatuhan manajer tersebut terhadap undang-undang pemerintah yang berlaku tegas.
+}
+
+Q81 "Audit Objective" (Tujuan Audit) menentukan: {
+    =Apa yang ingin dicapai oleh penugasan audit tersebut (misalnya, memastikan kerahasiaan data pasien).
+    ~Lokasi spesifik restoran tempat tim audit akan makan siang setelah rapat dengan klien perusahaan.
+    ~Merek perangkat keras baru yang akan dibeli klien tahun depan setelah proses lelang selesai.
+    ~Berapa banyak uang lembur yang akan diterima oleh tim auditor di akhir bulan setelah laporan selesai.
+}
+
+Q82 Jika auditor menemukan kesalahan minor berulang yang bukan kecurangan, apa tindakan terbaik? {
+    =Mengklasifikasikannya sebagai kelemahan proses dan merekomendasikan kontrol otomatis atau pelatihan staf.
+    ~Melaporkannya langsung kepada dewan direksi sebagai skandal perusahaan yang sangat besar dan memalukan.
+    ~Mengabaikannya karena dampaknya secara individual sangat kecil dan tidak material sama sekali.
+    ~Memanggil polisi untuk menangkap staf operasional yang melakukan kesalahan ketik minor tersebut.
+}
+
+Q83 Dokumen yang memberikan instruksi rinci langkah-demi-langkah bagi auditor di lapangan disebut: {
+    =Audit Program.
+    ~Business Case.
+    ~Service Level Agreement.
+    ~Acceptable Use Policy.
+}
+
+Q84 Apa tantangan utama saat melakukan audit pada infrastruktur Cloud Computing yang dikelola pihak ketiga? {
+    =Visibilitas dan kontrol langsung auditor terhadap infrastruktur fisik dan logis pihak ketiga tersebut sangat terbatas.
+    ~Auditor akan kesulitan menemukan lokasi gedung pusat data karena cuaca sering mendung (cloudy).
+    ~Data yang disimpan di cloud secara otomatis akan menguap dan hilang jika auditor mencoba mengaksesnya.
+    ~Biaya tiket pesawat untuk mengunjungi semua pusat data cloud di seluruh dunia terlalu mahal bagi tim audit.
+}
+
+Q85 "Information Technology Assurance Framework" (ITAF) dikembangkan oleh: {
+    =ISACA.
+    ~ISO (International Organization for Standardization).
+    ~IEEE (Institute of Electrical and Electronics Engineers).
+    ~PMI (Project Management Institute).
+}
+
+Q86 Manakah yang BUKAN merupakan prinsip inti dari etika profesional auditor sistem informasi? {
+    =Mencari publisitas publik atas temuan audit (Seeking Publicity).
+    ~Menjaga objektivitas dan independensi (Objectivity and Independence).
+    ~Mempertahankan kompetensi profesional (Professional Competence).
+    ~Menjaga kerahasiaan informasi klien (Confidentiality).
+}
+
+Q87 Saat mengaudit manajemen tambalan (Patch Management), auditor harus memeriksa apakah: {
+    =Tambalan diuji di lingkungan terpisah (test/staging) sebelum diterapkan di lingkungan produksi.
+    ~Semua tambalan diunduh dan dipasang secara otomatis langsung ke server produksi tanpa penundaan.
+    ~Administrator menghapus tambalan lama untuk menghemat kapasitas hard disk server.
+    ~Perusahaan membayar biaya berlangganan tambahan ke vendor perangkat lunak untuk setiap tambalan.
+}
+
+Q88 "Management Representation Letter" biasanya diperoleh pada tahap akhir audit. Tujuannya adalah untuk: {
+    =Meminta manajemen mengonfirmasi secara tertulis mengenai pernyataan lisan yang mereka berikan selama audit.
+    ~Meminta tanda tangan auditee agar auditor dapat segera menerima pembayaran honor penugasan.
+    ~Memberikan wewenang kepada auditor untuk mengambil alih operasional bisnis perusahaan secara penuh.
+    ~Menyatakan bahwa auditor bertanggung jawab penuh jika terjadi kesalahan pada laporan keuangan tahunan.
+}
+
+Q89 Apa yang dimaksud dengan "Compensating Control"? {
+    =Kontrol yang diterapkan untuk mengurangi risiko ketika kontrol utama tidak ada atau tidak efektif (misalnya karena keterbatasan staf).
+    ~Kontrol yang secara otomatis memberikan kompensasi atau bonus uang kepada karyawan yang bekerja sangat keras.
+    ~Kontrol yang berfungsi menggantikan posisi manajer senior saat manajer tersebut sedang pergi berlibur.
+    ~Kontrol yang dirancang khusus untuk memastikan aplikasi berjalan sepuluh kali lebih cepat dari sebelumnya.
+}
+
+Q90 Auditor menemukan banyak akun "Superuser" yang tidak diawasi. Mengapa hal ini merupakan risiko tinggi? {
+    =Pengguna superuser dapat mengubah data kritis dan menghapus log aktivitas mereka sendiri tanpa terdeteksi.
+    ~Akun superuser akan menggunakan lebih banyak bandwidth jaringan internet perusahaan sehingga menjadi lambat.
+    ~Merek perangkat keras yang digunakan akan cepat rusak jika sering diakses menggunakan hak superuser.
+    ~Vendor perangkat lunak akan mengenakan biaya lisensi yang sangat mahal untuk setiap akun superuser aktif.
+}
+
+Q91 Dalam melakukan penilaian "Audit Risk", faktor lingkungan eksternal (seperti perubahan regulasi pemerintah) termasuk dalam kategori: {
+    =Inherent Risk (Risiko Bawaan).
+    ~Detection Risk (Risiko Deteksi).
+    ~Sampling Risk (Risiko Pengambilan Sampel).
+    ~Operational Risk (Risiko Operasional Internal).
+}
+
+Q92 Keuntungan menggunakan "Electronic Working Papers" dibandingkan kertas tradisional adalah: {
+    =Meningkatkan efisiensi kolaborasi, pencarian data, keamanan, dan kemampuan analitik bagi tim audit.
+    ~Mengurangi beban pikiran auditor karena sistem lunak akan otomatis menulis analisis temuannya sendiri.
+    ~Membebaskan perusahaan dari kewajiban mematuhi undang-undang pajak daerah setempat yang berlaku.
+    ~Menjamin bahwa laporan audit tidak akan pernah disangkal oleh pihak auditee yang merasa keberatan.
+}
+
+Q93 Jika auditor menemukan celah keamanan kritis yang dieksploitasi secara aktif ("Zero-day" attack), apa yang harus dilakukan segera? {
+    =Menyimpang dari jadwal audit normal dan segera memberi tahu manajemen keamanan informasi untuk tindakan instan.
+    ~Mencatatnya di kertas kerja dan menunggu hingga rapat akhir bulan (Exit Meeting) untuk menyampaikannya.
+    ~Berpura-pura tidak melihat celah tersebut karena area tersebut tidak termasuk dalam ruang lingkup audit awal.
+    ~Mengumumkan penemuan celah kritis tersebut ke media sosial pribadi auditor agar mendapat pujian luas.
+}
+
+Q94 "Audit Methodologies" standar (seperti langkah Perencanaan -> Lapangan -> Pelaporan) membantu organisasi audit untuk mencapai: {
+    =Konsistensi, kualitas, dan efisiensi dalam pelaksanaan berbagai penugasan audit yang berbeda-beda.
+    ~Tingkat kelelahan yang ekstrem bagi setiap anggota staf audit yang masih baru direkrut di perusahaan.
+    ~Penambahan jumlah kertas yang digunakan di kantor secara eksponensial di setiap akhir kuartal.
+    ~Kebingungan auditee sehingga auditor bisa dengan mudah menemukan kesalahan-kesalahan yang ada.
+}
+
+Q95 Dalam mengevaluasi efektivitas fungsi "Help Desk", auditor SI paling tertarik pada metrik: {
+    =Tingkat penyelesaian masalah pada panggilan pertama (First Call Resolution Rate).
+    ~Jumlah panggilan telepon pribadi yang dilakukan oleh staf help desk saat jam kerja.
+    ~Merek headset telepon yang digunakan oleh staf pusat bantuan tersebut sehari-hari.
+    ~Tingkat kebisingan suara di ruang kerja staf help desk pada jam-jam paling sibuk.
+}
+
+Q96 Ketika menggunakan CAATs, risiko bahwa data yang diekstraksi auditor tidak lengkap dapat dimitigasi dengan: {
+    =Melakukan rekonsiliasi antara total kontrol dari file yang diekstraksi dengan sumber asli di sistem.
+    ~Membeli komputer dengan prosesor terbaru yang bisa mengekstrak data dalam hitungan detik saja.
+    ~Mengandalkan janji verbal administrator sistem bahwa seluruh file sudah disalin dengan benar.
+    ~Mengurangi jumlah baris data yang diekstraksi menjadi sepuluh baris saja agar lebih cepat diperiksa.
+}
+
+Q97 Manakah dari berikut ini yang merupakan kelemahan kontrol pada lingkungan "End-User Computing" (seperti spreadsheet Excel kompleks yang dibuat oleh staf bisnis)? {
+    =Kurangnya standar pengembangan, kontrol versi, dan pengujian logis dibandingkan aplikasi TI formal.
+    ~Perangkat lunak spreadsheet (seperti Microsoft Excel) harganya terlalu mahal untuk dibeli secara massal.
+    ~Warna sel pada spreadsheet seringkali membuat mata karyawan menjadi lelah saat bekerja terlalu lama.
+    ~Tidak ada kemungkinan sama sekali bagi rumus spreadsheet untuk menghitung angka dengan salah.
+}
+
+Q98 Jika auditee telah menerapkan sistem mitigasi, tugas terakhir auditor dalam siklus temuan tersebut adalah: {
+    =Melakukan pengujian "Follow-up" (Tindak Lanjut) untuk memverifikasi efektivitas mitigasi yang diklaim.
+    ~Mengirimkan faktur penagihan ganda ke manajemen karena telah menemukan dan menyelesaikan masalah.
+    ~Mengucapkan terima kasih secara tertulis dan langsung menutup arsip laporan tanpa perlu melihat hasilnya.
+    ~Membelikan makan malam perayaan bagi auditee karena telah mengikuti instruksi audit dengan patuh.
+}
+
+Q99 Auditor SI mengkaji "SLA (Service Level Agreement)" dengan penyedia cloud. Fokus utamanya adalah pada: {
+    =Ketentuan mengenai ketersediaan layanan (uptime), tanggung jawab keamanan data, dan prosedur pemulihan.
+    ~Jumlah karyawan yang dimiliki oleh penyedia layanan cloud tersebut di kantor pusat mereka.
+    ~Jenis makanan ringan yang disediakan penyedia cloud di pusat data bagi staf operasional mereka.
+    ~Warna logo resmi penyedia layanan cloud yang tertera pada setiap dokumen perjanjian tertulis.
+}
+
+Q100 Pada akhirnya, tujuan tertinggi dari fungsi Audit Sistem Informasi di sebuah organisasi adalah untuk: {
+    =Memberikan nilai tambah, membantu mengelola risiko, dan meningkatkan operasi untuk mencapai tujuan bisnis.
+    ~Menciptakan budaya ketakutan di seluruh departemen agar tidak ada satu pun staf yang berani melanggar aturan.
+    ~Menghabiskan anggaran sisa tahunan departemen agar tidak ditarik kembali oleh divisi keuangan pada akhir tahun.
+    ~Membuktikan bahwa auditor selalu memiliki tingkat kepintaran yang jauh lebih tinggi daripada staf operasional TI.
+}
