@@ -1,1 +1,4 @@
 # TUGAS_KEAMANANSIBER_SOAL
+
+Jana Rohman Wasiso
+123140046
